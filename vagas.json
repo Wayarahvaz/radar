@@ -1,6 +1,6 @@
 {
- "atualizado_em": "23/11/2026 às 19:03",
- "hoje": "2026-11-23",
+ "atualizado_em": "24/11/2026 às 17:41",
+ "hoje": "2026-11-24",
  "vagas": [
   {
    "id": "Gupy-12908947",
@@ -69,10 +69,10 @@
   },
   {
    "id": "Gupy-12796979",
-   "titulo": "ANALISTA BUSINESS INTELLIGENCE SR",
+   "titulo": "ANALISTA BUSINESS INTELLIGENCE SR, HÍBRIDA - SÃO PAULO/SP",
    "empresa": "Cogna Educação",
-   "local": "",
-   "modelo": "remote",
+   "local": "São Paulo",
+   "modelo": "hybrid",
    "publicada": "2026-11-18",
    "visto_em": "2026-11-23",
    "link": "https://cogna.gupy.io/job/eyJqb2JJZCI6MTI3OTY5NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
@@ -92,19 +92,6 @@
    "fonte": "Gupy",
    "nota": 2,
    "resumo": "Estamos em busca de um(a) Gerente de Parcerias e Novos Negócios com perfil estratégico, visão de mercado e forte capacidade de negociação para liderar iniciativas de crescimento, desenvolvimento de parcerias e expansão de negócios.Essa pessoa será responsável por identificar oportunidades, estruturar estudos de viabilidade econômica, conduzir negociações estratégicas e gerenciar todo o ciclo de de"
-  },
-  {
-   "id": "Gupy-12904800",
-   "titulo": "Analista de Dados",
-   "empresa": "ABT Atividades",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-17",
-   "visto_em": "2026-11-17",
-   "link": "https://abtatividades.gupy.io/job/eyJqb2JJZCI6MTI5MDQ4MDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 2,
-   "resumo": "Estamos em busca de um Analista de Dados para atuação em uma grande empresa de Tecnologia.Responsabilidades e atribuiçõesDesenvolver, manter e evoluir dashboards e relatórios no Power BI, alinhados às necessidades do negócio;Implementar políticas de segurança e LGPD na democratização dos dados;Conectar, extrair, tratar e transformar dados de diferentes fontes utilizando Power Query e SQL;Criar pai"
   },
   {
    "id": "Gupy-12915939",
@@ -131,19 +118,6 @@
    "fonte": "Gupy",
    "nota": 2,
    "resumo": "Na Topaz, não criamos apenas tecnologia. Nós transformamos o futuro do mercado financeiro. 🚀Somos um time #Multi de protagonistas que transformam ideias em soluções de impacto. Em nosso Topaz Team, fomentamos um ambiente de colaboração real onde sua curiosidade é premiada e seu potencial se expande, aprendendo com os melhores para resolver desafios complexos.Você está pronto(a) para ser protagonis"
-  },
-  {
-   "id": "RemoteOK-1137863",
-   "titulo": "Business Development Specialist Arabic speaker",
-   "empresa": "FP Markets",
-   "local": "",
-   "modelo": "remote",
-   "publicada": "2026-11-20",
-   "visto_em": "2026-11-23",
-   "link": "https://remoteOK.com/remote-jobs/remote-business-development-specialist-arabic-speaker-fp-markets-1137863",
-   "fonte": "RemoteOK",
-   "nota": 2,
-   "resumo": "FP Markets Group of Companies is a well-established multi-regulated broker, founded in Australia, offering traders access to CFD trading on Forex, Indices, Commodities, Stocks and Cryptocurrencies. We are growing and looking to recruit a Full-time Business Development Specialist (MENA region) to join our global team in one of these countries: UAE, Oman, Morocco, Lebanon, Egypt, Algeria. This posit"
   },
   {
    "id": "Gupy-12905031",
@@ -209,6 +183,19 @@
    "fonte": "Gupy",
    "nota": 1,
    "resumo": "Buscamos trabalhar com pessoas que entendam o potencial do mercado de games e que construam conosco o legado que queremos deixar daqui algumas décadas!Precisamos de pessoas práticas, comunicativas, que tragam soluções criativas e inovadoras e que estejam preparadas para enfrentar todos os desafios que encontraremos pelo caminho, pessoas motivadas, colaborativas, com mente aberta capazes de trabalh"
+  },
+  {
+   "id": "Gupy-12914680",
+   "titulo": "Technical Business Analyst VTEX",
+   "empresa": "Quality Digital",
+   "local": "",
+   "modelo": "remote",
+   "publicada": "2026-11-24",
+   "visto_em": "2026-11-24",
+   "link": "https://qualitydigital.gupy.io/job/eyJqb2JJZCI6MTI5MTQ2ODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 0,
+   "resumo": "Nós somos a Quality Digital! Saiba mais sobre a gente:Uma frase que nos define - Somos especialistas em soluções de TI e apaixonados por inovação! 🚀Ao infinito e além - Somos #semfronteiras. Nosso time está espalhado pelo Brasil e pelo mundo 🌎Nossa cultura - Mesmo distantes, estamos juntos 🧡 Temos cerimônias para estarmos mais próximos, compartilhar conhecimento e ficar por dentro das novidades da"
   },
   {
    "id": "Gupy-12831068",
