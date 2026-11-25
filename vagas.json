@@ -1,20 +1,7 @@
 {
- "atualizado_em": "24/11/2026 às 17:41",
- "hoje": "2026-11-24",
+ "atualizado_em": "25/11/2026 às 16:57",
+ "hoje": "2026-11-25",
  "vagas": [
-  {
-   "id": "Gupy-12908947",
-   "titulo": "Especialista Financeiro - M&A",
-   "empresa": "Rumo Logística",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-18",
-   "visto_em": "2026-11-18",
-   "link": "https://rumolog.gupy.io/job/eyJqb2JJZCI6MTI5MDg5NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 13,
-   "resumo": "Trabalhar na Rumo é fazer parte de algo grande: cada trem que parte, cada via cuidada, cada operação realizada com segurança faz diferença na vida de milhares de pessoas e empresas todos os dias. Aqui, valorizamos quem aprende fazendo, quem coloca a mão na massa e tem orgulho de ver o resultado do próprio esforço ganhar forma e seguir viagem. Sabemos que nada acontece sozinho: o movimento é coleti"
-  },
   {
    "id": "Gupy-12927154",
    "titulo": "Analista de Pricing Sênior",
@@ -29,17 +16,56 @@
    "resumo": "🚚 Transforme o transporte com a Motz! Somos uma transportadora digital que conecta embarcadores e caminhoneiros de todo o Brasil, desburocratizando processos e gerando renda por meio da tecnologia. Desde 2020, contamos com a herança de estrutura e segurança da Votorantim Cimentos e já transportamos mais de 19 milhões de toneladas em mais de 700 mil viagens! Especialistas em transporte para constru"
   },
   {
-   "id": "Gupy-12922593",
-   "titulo": "Analista de BI SR",
-   "empresa": "Grupo SysMap",
+   "id": "RemoteOK-1138081",
+   "titulo": "Revenue Operations Analyst",
+   "empresa": "Augment",
    "local": "",
    "modelo": "remote",
-   "publicada": "2026-11-23",
-   "visto_em": "2026-11-23",
-   "link": "https://gruposysmap.gupy.io/job/eyJqb2JJZCI6MTI5MjI1OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
+   "publicada": "2026-11-24",
+   "visto_em": "2026-11-25",
+   "link": "https://remoteOK.com/remote-jobs/remote-revenue-operations-analyst-augment-1138081",
+   "fonte": "RemoteOK",
    "nota": 5,
-   "resumo": "Você é apaixonado(a) por tecnologia e inovação?💡 No Grupo SysMap – que reúne SysMapSolutions, TriggoLabs e triggo.ai – acreditamos que grandes resultados nascem de pessoas incríveis.Somos uma empresa brasileira de tecnologia que, desde 1999, ajuda organizações a superar desafios complexos e acelerar sua transformação digital. Nossa atuação abrange diversos segmentos, como Telecom, Varejo, Educação"
+   "resumo": "About Augment Logistics is broken. Let's fix it. We are a team of engineers, product designers, and customer champions building Augie, Augment's AI teammate for supply chain. Augie reasons and acts like a seasoned operator, automating the busywork of quoting, dispatch, tracking, billing, and more for freight brokers, 3PLs, for-hire carriers, private fleets, and distributors. Our team has scaled bi"
+  },
+  {
+   "id": "Gupy-12945237",
+   "titulo": "Analista de Dados Pleno",
+   "empresa": "Genial Investimentos",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-11-25",
+   "visto_em": "2026-11-25",
+   "link": "https://genial.gupy.io/job/eyJqb2JJZCI6MTI5NDUyMzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 4,
+   "resumo": "A Genial Investimentos é uma das maiores plataformas de investimentos do Brasil. Com mais de 2 milhões de clientes, estamos presentes em todo o país por meio de nossos escritórios e assessores parceiros. Nascemos com um propósito claro: democratizar o acesso ao mercado financeiro, oferecendo produtos, serviços e tecnologia de ponta para todos os perfis de investidor — do iniciante ao profissional."
+  },
+  {
+   "id": "Gupy-12938282",
+   "titulo": "Analista de Dados Sênior",
+   "empresa": "Confidencial",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-11-25",
+   "visto_em": "2026-11-25",
+   "link": "https://vagas-confidenciais-pagina.gupy.io/job/eyJqb2JJZCI6MTI5MzgyODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 4,
+   "resumo": "Estamos em busca de um(a) Analista de Dados & Analytics para atuar em uma posição estratégica e hands-on, com foco na coleta, estruturação, tratamento e análise de grandes volumes de dados.A pessoa será responsável por desenvolver modelos, dashboards e análises que transformem dados em informações relevantes para o negócio, contribuindo diretamente para a tomada de decisão e identificação de oport"
+  },
+  {
+   "id": "Gupy-12940309",
+   "titulo": "Analista de Dados Sênior",
+   "empresa": "ISA ENERGIA BRASIL",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-11-24",
+   "visto_em": "2026-11-25",
+   "link": "https://isaenergiabrasil.gupy.io/job/eyJqb2JJZCI6MTI5NDAzMDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 4,
+   "resumo": "Quem somos?Somos a empresa pioneira no desenvolvimento de inovações que contribuem com a transição energética, a ISA ENERGIA BRASIL é formada por mais de 1.600 colaboradores e atua em 18 Estados do Brasil, operando uma rede de transmissão por onde trafegam cerca de 30% de toda a energia elétrica transmitida no País e aproximadamente 95% no Estado de São Paulo.A companhia está comprometida em contr"
   },
   {
    "id": "Gupy-12921793",
@@ -68,17 +94,30 @@
    "resumo": "A Caixa Vida e Previdência tem uma grande variedade de seguros de vida, planos de previdência e prestamista. Por aqui, trabalhamos com soluções de todos os tipos e custos para atender diferentes perfis de clientes. Afinal, o nosso propósito é cuidar das famílias brasileiras. Diariamente, olhamos para o Brasil para entender o presente e contribuir com o planejamento do futuro. A CVP existe para que"
   },
   {
-   "id": "Gupy-12796979",
-   "titulo": "ANALISTA BUSINESS INTELLIGENCE SR, HÍBRIDA - SÃO PAULO/SP",
-   "empresa": "Cogna Educação",
+   "id": "Gupy-12912280",
+   "titulo": "Analista de Pricing Pleno",
+   "empresa": "SPC Brasil",
    "local": "São Paulo",
    "modelo": "hybrid",
-   "publicada": "2026-11-18",
-   "visto_em": "2026-11-23",
-   "link": "https://cogna.gupy.io/job/eyJqb2JJZCI6MTI3OTY5NzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "publicada": "2026-11-25",
+   "visto_em": "2026-11-25",
+   "link": "https://spcbrasil.gupy.io/job/eyJqb2JJZCI6MTI5MTIyODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "fonte": "Gupy",
    "nota": 4,
-   "resumo": "A Cogna é a maior e mais completa organização de soluções educacionais do Brasil. Com atuação dos 2 aos 100 anos, reúne negócios de Educação Básica, Ensino Superior e Educação Continuada, combinando conteúdo, tecnologia, dados e conhecimento pedagógico para oferecer experiências de aprendizagem cada vez mais relevantes e personalizadas. Presente em todo o país, a companhia tem como propósito impul"
+   "resumo": "SPC Brasil: Há mais de 70 anos conectando dados, negócios e oportunidades! Aqui no SPC Brasil, transformamos dados em inteligência para ajudar empresas e consumidores a tomarem decisões mais seguras, estratégicas e eficientes. Ao longo da nossa trajetória, evoluímos de uma referência em informações de crédito para uma das maiores datatechs do país, combinando tecnologia, inovação e conhecimento pa"
+  },
+  {
+   "id": "Gupy-12933788",
+   "titulo": "Analista de Dados Sênior – Vaga Afirmativa PcD",
+   "empresa": "Fortbras",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-11-24",
+   "visto_em": "2026-11-25",
+   "link": "https://fortbras.gupy.io/job/eyJqb2JJZCI6MTI5MzM3ODgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 3,
+   "resumo": "A Fortbras tem como razão de existir, ser PEÇA- CHAVE na MOBILIDADE Brasileira, facilitando a VIDA de nossos COLABORADORES e CLIENTESEstar cada vez mais próximo dos clientes é o principal objetivo, oferecendo os principais itens para reposição automotiva de marcas nacionais e estrangeiras com qualidade, agilidade e com atendimento qualificado.Hoje a Fortbras é uma das Empresas que mais cresce no s"
   },
   {
    "id": "Gupy-12922117",
@@ -94,30 +133,17 @@
    "resumo": "Estamos em busca de um(a) Gerente de Parcerias e Novos Negócios com perfil estratégico, visão de mercado e forte capacidade de negociação para liderar iniciativas de crescimento, desenvolvimento de parcerias e expansão de negócios.Essa pessoa será responsável por identificar oportunidades, estruturar estudos de viabilidade econômica, conduzir negociações estratégicas e gerenciar todo o ciclo de de"
   },
   {
-   "id": "Gupy-12915939",
-   "titulo": "Analista de BI PL - Call Center (São Paulo/SP) ",
-   "empresa": "Alares Internet",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-18",
-   "visto_em": "2026-11-18",
-   "link": "https://alaresinternet.gupy.io/job/eyJqb2JJZCI6MTI5MTU5MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
+   "id": "Himalayas-https://himalayas.app/companies/genesys/jobs/senior-business-development-representative",
+   "titulo": "Senior Business Development Representative",
+   "empresa": "Genesys",
+   "local": "Brazil",
+   "modelo": "remote",
+   "publicada": "2026-11-25",
+   "visto_em": "2026-11-25",
+   "link": "https://himalayas.app/companies/genesys/jobs/senior-business-development-representative?utm_source=api",
+   "fonte": "Himalayas",
    "nota": 2,
-   "resumo": "Você gosta de trabalhar em equipe? É uma pessoa proativa?Venha ser nosso(a) Analista de BI, e compartilhar conexões com nosso time, contribuindo com suas análises e informações para um ambiente de trabalho produtivo e descomplicado.O nosso time da área de Call Center está aguardando você!#vemserAlares#vagasAlaresResponsabilidades e atribuiçõesVocê vai fazer aqui:Implantar e gerenciar relatórios op"
-  },
-  {
-   "id": "Gupy-12856048",
-   "titulo": "Sr Business Analyst",
-   "empresa": "Topaz Brasil",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-17",
-   "visto_em": "2026-11-18",
-   "link": "https://topazbrasil.gupy.io/job/eyJqb2JJZCI6MTI4NTYwNDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 2,
-   "resumo": "Na Topaz, não criamos apenas tecnologia. Nós transformamos o futuro do mercado financeiro. 🚀Somos um time #Multi de protagonistas que transformam ideias em soluções de impacto. Em nosso Topaz Team, fomentamos um ambiente de colaboração real onde sua curiosidade é premiada e seu potencial se expande, aprendendo com os melhores para resolver desafios complexos.Você está pronto(a) para ser protagonis"
+   "resumo": "Be the one building AI-powered experiences where they matter most. At Genesys, we help organizations create better customer experiences through AI-powered experience orchestration. Our platform connects people, systems, data and AI to help organizations deliver more personalized service, improve operational efficiency and build stronger customer relationships. Help build, support and operate techn"
   },
   {
    "id": "Gupy-12905031",
@@ -146,17 +172,17 @@
    "resumo": "En Atlas, tenemos personas apasionadas, curiosas, cuestionadoras y atrevidas, que buscan soluciones de impacto para acelerar nuestro crecimiento. Aquí unimos tecnología, infraestructura, desarrollo, respeto y diversidad para construir relaciones significativas y duraderas. Estamos en busca de personas que se emocionen ante los desafíos y que deseen contribuir a la construcción de un mundo mejor. T"
   },
   {
-   "id": "Gupy-12863487",
-   "titulo": "Business Development Representative (BDR)",
-   "empresa": "Kamino",
+   "id": "Gupy-12941728",
+   "titulo": "12941728 - Gerente de Operações e Novos Negócios",
+   "empresa": "MTP Métodos e Tecnologia – Brasil",
    "local": "São Paulo",
    "modelo": "hybrid",
-   "publicada": "2026-11-18",
-   "visto_em": "2026-11-18",
-   "link": "https://kamino.gupy.io/job/eyJqb2JJZCI6MTI4NjM0ODcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "publicada": "2026-11-25",
+   "visto_em": "2026-11-25",
+   "link": "https://mtpbrasil.gupy.io/job/eyJqb2JJZCI6MTI5NDE3MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "fonte": "Gupy",
    "nota": 1,
-   "resumo": "Quem somos:Junte-se ao time que está construindo a infraestrutura financeira do futuro da América Latina. 🚀Somos mais do que um software financeiro. A Kamino é a plataforma de gestão financeira mais completa para empresas de serviços de médio porte no Brasil.Nosso grande diferencial está em unir um software que automatiza operações financeiras (contas a pagar, contas a receber e conciliação) à int"
+   "resumo": "A MTP – Métodos e Tecnologia é uma multinacional espanhola com 28 anos de atuação, presente em mais de 21 países, com sedes no Brasil, Espanha e México. Somos especialistas em Digital Business Assurance, unindo estratégia, tecnologia e inovação para apoiar grandes empresas em sua jornada de transformação digital. Com mais de 80 clientes ativos nos setores de Finanças, Seguros, Telecom, Indústria, "
   },
   {
    "id": "Gupy-12924024",
@@ -196,19 +222,6 @@
    "fonte": "Gupy",
    "nota": 0,
    "resumo": "Nós somos a Quality Digital! Saiba mais sobre a gente:Uma frase que nos define - Somos especialistas em soluções de TI e apaixonados por inovação! 🚀Ao infinito e além - Somos #semfronteiras. Nosso time está espalhado pelo Brasil e pelo mundo 🌎Nossa cultura - Mesmo distantes, estamos juntos 🧡 Temos cerimônias para estarmos mais próximos, compartilhar conhecimento e ficar por dentro das novidades da"
-  },
-  {
-   "id": "Gupy-12831068",
-   "titulo": "Business Analyst",
-   "empresa": "Topaz Brasil",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-17",
-   "visto_em": "2026-11-18",
-   "link": "https://topazbrasil.gupy.io/job/eyJqb2JJZCI6MTI4MzEwNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 0,
-   "resumo": "Na Topaz, não criamos apenas tecnologia. Nós transformamos o futuro do mercado financeiro. 🚀Somos um time #Multi de protagonistas que transformam ideias em soluções de impacto. Em nosso Topaz Team, fomentamos um ambiente de colaboração real onde sua curiosidade é premiada e seu potencial se expande, aprendendo com os melhores para resolver desafios complexos.Você está pronto(a) para ser protagonis"
   },
   {
    "id": "Gupy-12927125",
