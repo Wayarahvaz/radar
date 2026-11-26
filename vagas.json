@@ -1,7 +1,20 @@
 {
- "atualizado_em": "25/11/2026 às 16:57",
- "hoje": "2026-11-25",
+ "atualizado_em": "26/11/2026 às 16:38",
+ "hoje": "2026-11-26",
  "vagas": [
+  {
+   "id": "Gupy-12949630",
+   "titulo": "Analista de Revenue Management Pleno - Pricing - Acessível também para Pessoas com Deficiência",
+   "empresa": "GOL Linhas Aéreas",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-11-26",
+   "visto_em": "2026-11-26",
+   "link": "https://golcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5NDk2MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 6,
+   "resumo": "A área de Pricing e Revenue Management é responsável por maximizar a receita da companhia por meio da gestão estratégica de preços, inventário e demanda, assegurando a melhor combinação entre ocupação, rentabilidade e competitividade nos diversos mercados em que atuamos. Dentro desse contexto, o time de Estratégia e Desenvolvimento de Revenue Management atua na evolução contínua dos processos, met"
+  },
   {
    "id": "Gupy-12927154",
    "titulo": "Analista de Pricing Sênior",
@@ -27,6 +40,19 @@
    "fonte": "RemoteOK",
    "nota": 5,
    "resumo": "About Augment Logistics is broken. Let's fix it. We are a team of engineers, product designers, and customer champions building Augie, Augment's AI teammate for supply chain. Augie reasons and acts like a seasoned operator, automating the busywork of quoting, dispatch, tracking, billing, and more for freight brokers, 3PLs, for-hire carriers, private fleets, and distributors. Our team has scaled bi"
+  },
+  {
+   "id": "Gupy-12950508",
+   "titulo": "Analista de Dados e Performance de Compras Pleno",
+   "empresa": "Sem Parar Corpay",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-11-26",
+   "visto_em": "2026-11-26",
+   "link": "https://semparar.gupy.io/job/eyJqb2JJZCI6MTI5NTA1MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 4,
+   "resumo": "Unidade de Negócio: Sem PararLocal de trabalho: Pinheiros/São PauloModelo de trabalho: Híbrido 2x3 (ida ao escritório duas vezes na semana)Objetivos do cargo que você irá atuar: Buscamos um(a) com perfil analítico e orientado a dados, dinâmico e com facilidade para lidar com diferentes sistemas, para estruturar e conduzir toda a camada de dados da área de Compras do grupo e atuar na gestão de indi"
   },
   {
    "id": "Gupy-12945237",
@@ -68,32 +94,6 @@
    "resumo": "Quem somos?Somos a empresa pioneira no desenvolvimento de inovações que contribuem com a transição energética, a ISA ENERGIA BRASIL é formada por mais de 1.600 colaboradores e atua em 18 Estados do Brasil, operando uma rede de transmissão por onde trafegam cerca de 30% de toda a energia elétrica transmitida no País e aproximadamente 95% no Estado de São Paulo.A companhia está comprometida em contr"
   },
   {
-   "id": "Gupy-12921793",
-   "titulo": "Analista de BI Pleno",
-   "empresa": "Memed ativo",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-19",
-   "visto_em": "2026-11-19",
-   "link": "https://memed.gupy.io/job/eyJqb2JJZCI6MTI5MjE3OTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 4,
-   "resumo": "A Memed é uma healthtech que está transformando a forma como médicos, pacientes e a indústria farmacêutica se conectam por meio da tecnologia. Nosso propósito é simplificar o acesso à informação médica e elevar a qualidade do cuidado em saúde no Brasil. Fazemos isso desenvolvendo soluções digitais que apoiam o médico na prática clínica e conectam diferentes atores do ecossistema de saúde. Hoje, no"
-  },
-  {
-   "id": "Gupy-12897047",
-   "titulo": "Analista Business Intelligence Sr",
-   "empresa": "CAIXA Vida e Previdência",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-19",
-   "visto_em": "2026-11-20",
-   "link": "https://caixavidaeprevidencia.gupy.io/job/eyJqb2JJZCI6MTI4OTcwNDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 4,
-   "resumo": "A Caixa Vida e Previdência tem uma grande variedade de seguros de vida, planos de previdência e prestamista. Por aqui, trabalhamos com soluções de todos os tipos e custos para atender diferentes perfis de clientes. Afinal, o nosso propósito é cuidar das famílias brasileiras. Diariamente, olhamos para o Brasil para entender o presente e contribuir com o planejamento do futuro. A CVP existe para que"
-  },
-  {
    "id": "Gupy-12912280",
    "titulo": "Analista de Pricing Pleno",
    "empresa": "SPC Brasil",
@@ -105,6 +105,45 @@
    "fonte": "Gupy",
    "nota": 4,
    "resumo": "SPC Brasil: Há mais de 70 anos conectando dados, negócios e oportunidades! Aqui no SPC Brasil, transformamos dados em inteligência para ajudar empresas e consumidores a tomarem decisões mais seguras, estratégicas e eficientes. Ao longo da nossa trajetória, evoluímos de uma referência em informações de crédito para uma das maiores datatechs do país, combinando tecnologia, inovação e conhecimento pa"
+  },
+  {
+   "id": "Gupy-12950412",
+   "titulo": "ESPECIALISTA DE INTELIGÊNCIA DE MERCADO",
+   "empresa": "Cogna Educação",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-11-26",
+   "visto_em": "2026-11-26",
+   "link": "https://cogna.gupy.io/job/eyJqb2JJZCI6MTI5NTA0MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 3,
+   "resumo": "A Cogna é a maior e mais completa organização de soluções educacionais do Brasil. Com atuação dos 2 aos 100 anos, reúne negócios de Educação Básica, Ensino Superior e Educação Continuada, combinando conteúdo, tecnologia, dados e conhecimento pedagógico para oferecer experiências de aprendizagem cada vez mais relevantes e personalizadas. Presente em todo o país, a companhia tem como propósito impul"
+  },
+  {
+   "id": "Gupy-12946270",
+   "titulo": "Analista Comercial Pleno | Mercado de Energia ",
+   "empresa": "Thymos Energia",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-11-25",
+   "visto_em": "2026-11-26",
+   "link": "https://thymosenergia.gupy.io/job/eyJqb2JJZCI6MTI5NDYyNzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 3,
+   "resumo": "Na Thymos, acreditamos que atuar no setor elétrico vai muito além de oferecer soluções — é construir relacionamentos de confiança e ajudar nossos clientes a tomar decisões estratégicas que gerem valor para seus negócios.Nosso time Comercial tem papel fundamental nessa missão: identificar oportunidades, entender as necessidades dos clientes e conectar desafios de mercado às soluções que desenvolvem"
+  },
+  {
+   "id": "Gupy-12941708",
+   "titulo": "Analista de Dados – Produtos e Estratégia Comercial",
+   "empresa": "Viacerta Financeira",
+   "local": "",
+   "modelo": "remote",
+   "publicada": "2026-11-26",
+   "visto_em": "2026-11-26",
+   "link": "https://viacerta.gupy.io/job/eyJqb2JJZCI6MTI5NDE3MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 3,
+   "resumo": "A Viacerta Financeira é uma instituição financeira regulada pelo Banco Central, que oferece financiamentos e empréstimos, com e sem garantia, por meio de redes de varejo, correspondentes bancários, lojas próprias e canais digitais. Estamos buscando uma pessoa Analista de Dados para integrar nossa área de Estratégia Comercial, apoiando a evolução dos nossos produtos financeiros e a tomada de decisõ"
   },
   {
    "id": "Gupy-12933788",
@@ -120,30 +159,17 @@
    "resumo": "A Fortbras tem como razão de existir, ser PEÇA- CHAVE na MOBILIDADE Brasileira, facilitando a VIDA de nossos COLABORADORES e CLIENTESEstar cada vez mais próximo dos clientes é o principal objetivo, oferecendo os principais itens para reposição automotiva de marcas nacionais e estrangeiras com qualidade, agilidade e com atendimento qualificado.Hoje a Fortbras é uma das Empresas que mais cresce no s"
   },
   {
-   "id": "Gupy-12922117",
-   "titulo": "Gerente de Parcerias e Novos Negócios - Edenred",
-   "empresa": "Michael Page | Enterprise Solutions 2",
+   "id": "Gupy-12947639",
+   "titulo": "Analista Sênior de Business Development ",
+   "empresa": "Confidencial",
    "local": "São Paulo",
    "modelo": "hybrid",
-   "publicada": "2026-11-19",
-   "visto_em": "2026-11-19",
-   "link": "https://pageoutsourcingbr.gupy.io/job/eyJqb2JJZCI6MTI5MjIxMTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "publicada": "2026-11-26",
+   "visto_em": "2026-11-26",
+   "link": "https://escritorio-confidencial.gupy.io/job/eyJqb2JJZCI6MTI5NDc2MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "fonte": "Gupy",
    "nota": 2,
-   "resumo": "Estamos em busca de um(a) Gerente de Parcerias e Novos Negócios com perfil estratégico, visão de mercado e forte capacidade de negociação para liderar iniciativas de crescimento, desenvolvimento de parcerias e expansão de negócios.Essa pessoa será responsável por identificar oportunidades, estruturar estudos de viabilidade econômica, conduzir negociações estratégicas e gerenciar todo o ciclo de de"
-  },
-  {
-   "id": "Himalayas-https://himalayas.app/companies/genesys/jobs/senior-business-development-representative",
-   "titulo": "Senior Business Development Representative",
-   "empresa": "Genesys",
-   "local": "Brazil",
-   "modelo": "remote",
-   "publicada": "2026-11-25",
-   "visto_em": "2026-11-25",
-   "link": "https://himalayas.app/companies/genesys/jobs/senior-business-development-representative?utm_source=api",
-   "fonte": "Himalayas",
-   "nota": 2,
-   "resumo": "Be the one building AI-powered experiences where they matter most. At Genesys, we help organizations create better customer experiences through AI-powered experience orchestration. Our platform connects people, systems, data and AI to help organizations deliver more personalized service, improve operational efficiency and build stronger customer relationships. Help build, support and operate techn"
+   "resumo": "Buscamos um(a) profissional para atuar na área de Business Development, com foco no desenvolvimento de negócios, inteligência de mercado e apoio às estratégias de crescimento da empresa. Responsabilidades e atribuiçõesDesenvolvimento de Negócios, com foco na gestão de CRM;Gerenciar e aprimorar o CRM, mantendo a base de clientes e oportunidades atualizada e organizada;Desenvolver estratégias de rel"
   },
   {
    "id": "Gupy-12905031",
@@ -157,19 +183,6 @@
    "fonte": "Gupy",
    "nota": 1,
    "resumo": "Quem somos:Junte-se ao time que está construindo a infraestrutura financeira do futuro da América Latina. 🚀Somos mais do que um software financeiro. A Kamino é a plataforma de gestão financeira mais completa para empresas de serviços de médio porte no Brasil.Nosso grande diferencial está em unir um software que automatiza operações financeiras (contas a pagar, contas a receber e conciliação) à int"
-  },
-  {
-   "id": "Gupy-12880121",
-   "titulo": "Business Development Representative | Colombia",
-   "empresa": "Atlas Governance",
-   "local": "",
-   "modelo": "remote",
-   "publicada": "2026-11-19",
-   "visto_em": "2026-11-20",
-   "link": "https://atlas-governance-es.gupy.io/job/eyJqb2JJZCI6MTI4ODAxMjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 1,
-   "resumo": "En Atlas, tenemos personas apasionadas, curiosas, cuestionadoras y atrevidas, que buscan soluciones de impacto para acelerar nuestro crecimiento. Aquí unimos tecnología, infraestructura, desarrollo, respeto y diversidad para construir relaciones significativas y duraderas. Estamos en busca de personas que se emocionen ante los desafíos y que deseen contribuir a la construcción de un mundo mejor. T"
   },
   {
    "id": "Gupy-12941728",
