@@ -1,6 +1,6 @@
 {
- "atualizado_em": "27/11/2026 às 16:29",
- "hoje": "2026-11-27",
+ "atualizado_em": "30/11/2026 às 20:25",
+ "hoje": "2026-11-30",
  "vagas": [
   {
    "id": "Gupy-12949630",
@@ -16,17 +16,30 @@
    "resumo": "A área de Pricing e Revenue Management é responsável por maximizar a receita da companhia por meio da gestão estratégica de preços, inventário e demanda, assegurando a melhor combinação entre ocupação, rentabilidade e competitividade nos diversos mercados em que atuamos. Dentro desse contexto, o time de Estratégia e Desenvolvimento de Revenue Management atua na evolução contínua dos processos, met"
   },
   {
-   "id": "Gupy-12927154",
-   "titulo": "Analista de Pricing Sênior",
-   "empresa": "Motz",
+   "id": "Gupy-12956955",
+   "titulo": "Analista de Inteligência de Negócios Sênior",
+   "empresa": "estadao",
    "local": "São Paulo",
    "modelo": "hybrid",
-   "publicada": "2026-11-23",
-   "visto_em": "2026-11-23",
-   "link": "https://motz.gupy.io/job/eyJqb2JJZCI6MTI5MjcxNTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "publicada": "2026-11-27",
+   "visto_em": "2026-11-30",
+   "link": "https://estadao.gupy.io/job/eyJqb2JJZCI6MTI5NTY5NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "fonte": "Gupy",
-   "nota": 6,
-   "resumo": "🚚 Transforme o transporte com a Motz! Somos uma transportadora digital que conecta embarcadores e caminhoneiros de todo o Brasil, desburocratizando processos e gerando renda por meio da tecnologia. Desde 2020, contamos com a herança de estrutura e segurança da Votorantim Cimentos e já transportamos mais de 19 milhões de toneladas em mais de 700 mil viagens! Especialistas em transporte para constru"
+   "nota": 4,
+   "resumo": "Atuação com SQL (bancos relacionais e data lake), BI (Power BI, Looker ou Tableau) e análise de cohorts para métricas de assinatura (Churn, LTV, retenção e engajamento). Foco em qualidade de dados, automação de relatórios e apoio decisório para Produto, CRM, Marketing e Diretoria. Responsabilidades e atribuições Extração e modelagem de dados: construir queries complexas em SQL para extrair e estru"
+  },
+  {
+   "id": "Gupy-12947584",
+   "titulo": "12947584 |Analista de Dados SR",
+   "empresa": "Almaviva Solutions",
+   "local": "",
+   "modelo": "remote",
+   "publicada": "2026-11-30",
+   "visto_em": "2026-11-30",
+   "link": "https://almavivasolutions.gupy.io/job/eyJqb2JJZCI6MTI5NDc1ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 4,
+   "resumo": "Junte-se a nós!Aqui, você encontra excelentes oportunidades para o desenvolvimento da sua carreira.▶️Conhecimento: Valorização e incentivo da capacitação e conquista de certificações técnicas das pessoas colaboradoras.▶️Desafio: Trabalhamos com as tecnologias mais inovadoras de nossos parceiros estratégicos▶️Plano de Carreira: Hoje, a maioria do corpo diretivo e gerencial são de profissionais form"
   },
   {
    "id": "Gupy-12950508",
@@ -133,6 +146,19 @@
    "resumo": "A Viacerta Financeira é uma instituição financeira regulada pelo Banco Central, que oferece financiamentos e empréstimos, com e sem garantia, por meio de redes de varejo, correspondentes bancários, lojas próprias e canais digitais. Estamos buscando uma pessoa Analista de Dados para integrar nossa área de Estratégia Comercial, apoiando a evolução dos nossos produtos financeiros e a tomada de decisõ"
   },
   {
+   "id": "Gupy-12954636",
+   "titulo": "Analista de Dados Sr. - Growth (Mídia e Aquisição)",
+   "empresa": "Omie",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-11-27",
+   "visto_em": "2026-11-30",
+   "link": "https://carreirasomie.gupy.io/job/eyJqb2JJZCI6MTI5NTQ2MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 3,
+   "resumo": "A Omie tem como propósito trazer prosperidade para o ecossistema empreendedor brasileiro. Por isso, buscamos por pessoas com mentalidade de crescimento, valorizando perfis que tenham capacidade de adaptação, senso colaborativo e sejam motivadas pela inovação e pelo aprendizado contínuo.Faça parte da história de uma das empresas de tecnologia que mais cresce no país! 🚀#VempraOmieResponsabilidades e"
+  },
+  {
    "id": "Gupy-12933788",
    "titulo": "Analista de Dados Sênior – Vaga Afirmativa PcD",
    "empresa": "Fortbras",
@@ -144,6 +170,45 @@
    "fonte": "Gupy",
    "nota": 3,
    "resumo": "A Fortbras tem como razão de existir, ser PEÇA- CHAVE na MOBILIDADE Brasileira, facilitando a VIDA de nossos COLABORADORES e CLIENTESEstar cada vez mais próximo dos clientes é o principal objetivo, oferecendo os principais itens para reposição automotiva de marcas nacionais e estrangeiras com qualidade, agilidade e com atendimento qualificado.Hoje a Fortbras é uma das Empresas que mais cresce no s"
+  },
+  {
+   "id": "Gupy-12958260",
+   "titulo": "Analista de Negócios e Projetos Pleno | Business Analyst ",
+   "empresa": "Smarthis",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-11-28",
+   "visto_em": "2026-11-30",
+   "link": "https://smarthis.gupy.io/job/eyJqb2JJZCI6MTI5NTgyNjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 3,
+   "resumo": "Quem somos:A Smarthis é referência em transformação digital na América Latina, com atuação em mais de 25 países e um time de 200+ especialistas apaixonados por inovação. Nossa expertise está em soluções integradas de ponta a ponta, combinando: Inteligência Artificial Agentes Inteligentes (Agentic AI) Data & Analytics Automação e Orquestração de ProcessosTrabalhamos lado a lado com os maiores forne"
+  },
+  {
+   "id": "Gupy-12961219",
+   "titulo": "Coordenador(a) de Pricing Estratégico  ",
+   "empresa": "Unidas",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-11-30",
+   "visto_em": "2026-11-30",
+   "link": "https://unidas.gupy.io/job/eyJqb2JJZCI6MTI5NjEyMTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 3,
+   "resumo": "A Unidas, integrante do grupo Brookfield, é uma das maiores empresas do setor de mobilidade no Brasil.Conta com cerca de 100 mil ativos entre veículos leves, caminhões, máquinas e equipamentos pesados, e oferece uma plataforma completa de soluções de gestão e locação de veículos, operações e manutenção, trazendo economia e praticidade para pessoas e empresas em todo o país.Conta também com mais de"
+  },
+  {
+   "id": "Gupy-12958837",
+   "titulo": "Analista Sênior de Inteligência de Mercado e Dados ",
+   "empresa": "Anbima",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-11-29",
+   "visto_em": "2026-11-30",
+   "link": "https://anbima.gupy.io/job/eyJqb2JJZCI6MTI5NTg4MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 2,
+   "resumo": "Buscamos uma Analista de Inteligência de Mercados em Fundos de Investimentos com perfil analítico para atuar na geração mapear oportunidades de negócios, monitorar a concorrência e prever tendências macroeconômicas de inteligência de mercado para a indústria de fundos de investimento. O profissional será responsável por transformar grandes volumes de dados em análises, insights e narrativas que ap"
   },
   {
    "id": "Gupy-12947639",
@@ -159,17 +224,30 @@
    "resumo": "Buscamos um(a) profissional para atuar na área de Business Development, com foco no desenvolvimento de negócios, inteligência de mercado e apoio às estratégias de crescimento da empresa. Responsabilidades e atribuiçõesDesenvolvimento de Negócios, com foco na gestão de CRM;Gerenciar e aprimorar o CRM, mantendo a base de clientes e oportunidades atualizada e organizada;Desenvolver estratégias de rel"
   },
   {
-   "id": "Gupy-12905031",
-   "titulo": "Business Development Representative (BDR) - Transporte e Logística",
-   "empresa": "Kamino",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-23",
-   "visto_em": "2026-11-23",
-   "link": "https://kamino.gupy.io/job/eyJqb2JJZCI6MTI5MDUwMzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 1,
-   "resumo": "Quem somos:Junte-se ao time que está construindo a infraestrutura financeira do futuro da América Latina. 🚀Somos mais do que um software financeiro. A Kamino é a plataforma de gestão financeira mais completa para empresas de serviços de médio porte no Brasil.Nosso grande diferencial está em unir um software que automatiza operações financeiras (contas a pagar, contas a receber e conciliação) à int"
+   "id": "Himalayas-https://himalayas.app/companies/rise-data-labs/jobs/wholesale-sales-operations-ai-training-specialist-task-creation-model-eval",
+   "titulo": "Wholesale & Sales Operations AI Training Specialist — Task Creation & Model Eval",
+   "empresa": "Rise Data Labs",
+   "local": "",
+   "modelo": "remote",
+   "publicada": "2026-11-30",
+   "visto_em": "2026-11-30",
+   "link": "https://himalayas.app/companies/rise-data-labs/jobs/wholesale-sales-operations-ai-training-specialist-task-creation-model-eval?utm_source=api",
+   "fonte": "Himalayas",
+   "nota": 2,
+   "resumo": "About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts,"
+  },
+  {
+   "id": "Himalayas-https://himalayas.app/companies/veta-virtual/jobs/senior-business-development-associate",
+   "titulo": "Senior Business Development Associate",
+   "empresa": "Veta Virtual",
+   "local": "Albania, Andorra, Anguilla, Antigua and Barbuda, Argentina, Aruba, Austria, Bahamas, Barbados, Belarus, Belgium, Belize, Bermuda, Bolivia, Bonaire, Sint Eustatius and Saba, Bosnia and Herzegovina, Brazil, Bulgaria, Cayman Islands, Chile, Colombia, Costa Rica, Croatia, Cuba, Cyprus, Czechia, Denmark, Dominica, Dominican Republic, Ecuador, El Salvador, Estonia, Falkland Islands (Malvinas), Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Grenada, Guatemala, Guernsey, Guyana, Haiti, Holy See (Vatican City State), Honduras, Hungary, Iceland, Ireland, Isle of Man, Italy, Jamaica, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Mexico, Moldova, Monaco, Montenegro, Montserrat, Netherlands, Nicaragua, North Macedonia, Norway, Panama, Paraguay, Peru, Poland, Portugal, Puerto Rico, Romania, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, San Marino, Serbia, Slovakia, Slovenia, South Georgia and the South Sandwich Islands, Spain, Suriname, Svalbard and Jan Mayen, Sweden, Switzerland, Trinidad and Tobago, Turks and Caicos Islands, Ukraine, United Kingdom, Uruguay, Venezuela, Virgin Islands, British, Virgin Islands, U.S., Åland Islands",
+   "modelo": "remote",
+   "publicada": "2026-11-30",
+   "visto_em": "2026-11-30",
+   "link": "https://himalayas.app/companies/veta-virtual/jobs/senior-business-development-associate?utm_source=api",
+   "fonte": "Himalayas",
+   "nota": 2,
+   "resumo": "Launch Your Next Successful Chapter with Veta Virtual! 🚀 💸 Competitive Base in USD | 💻 100% Remote | 🎯 Senior Role | 🤝 Business Development + Client Experience Veta Virtual is hiring a Senior Business Development Associate to join our own growing team. We are a human-centred operations partner for small and midsize firms in the US and Canada. Through our Remote Talent service, we place fully manag"
   },
   {
    "id": "Gupy-12941728",
@@ -185,6 +263,19 @@
    "resumo": "A MTP – Métodos e Tecnologia é uma multinacional espanhola com 28 anos de atuação, presente em mais de 21 países, com sedes no Brasil, Espanha e México. Somos especialistas em Digital Business Assurance, unindo estratégia, tecnologia e inovação para apoiar grandes empresas em sua jornada de transformação digital. Com mais de 80 clientes ativos nos setores de Finanças, Seguros, Telecom, Indústria, "
   },
   {
+   "id": "Himalayas-https://himalayas.app/companies/uvation/jobs/ecommerce-product-catalog-research-analyst",
+   "titulo": "Ecommerce Product Catalog & Research Analyst",
+   "empresa": "uvation",
+   "local": "",
+   "modelo": "remote",
+   "publicada": "2026-11-30",
+   "visto_em": "2026-11-30",
+   "link": "https://himalayas.app/companies/uvation/jobs/ecommerce-product-catalog-research-analyst?utm_source=api",
+   "fonte": "Himalayas",
+   "nota": 1,
+   "resumo": "Job Overview At Uvation, we are committed to delivering innovative technology solutions and maintaining a high-quality product marketplace. We are looking for a detail-oriented Product Research & Catalog Executive who will be responsible for researching, creating, and maintaining accurate product listings while ensuring alignment with the latest technology trends. Key Responsibilities Conduct in-d"
+  },
+  {
    "id": "Gupy-12803697",
    "titulo": "Gerente de Planejamento Estratégico Comercial",
    "empresa": "Snack Content",
@@ -198,30 +289,30 @@
    "resumo": "Buscamos uma pessoa Gerente de Planejamento Estratégico para liderar a construção das estratégias comerciais e de campanhas de TikTok Shop para as diferentes divisões e marcas do grupo L’Oréal. Essa pessoa será responsável por conectar insights de Dados, direcionamentos de Shop e oportunidades das diferentes frentes, transformando-os em planos estratégicos integrados, alinhados aos objetivos de ne"
   },
   {
-   "id": "Gupy-12927125",
-   "titulo": "EXECUTIVO DE VENDAS KEY ACCOUNT I SOROCABA/SP",
-   "empresa": "Localiza&Co",
-   "local": "Sorocaba",
-   "modelo": "on-site",
-   "publicada": "2026-11-23",
-   "visto_em": "2026-11-23",
-   "link": "https://localiza.gupy.io/job/eyJqb2JJZCI6MTI5MjcxMjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 0,
-   "resumo": "LOCALIZA&COEstar em constante evolução nos trouxe até aqui. Ao lado de talentos e habilidades múltiplas nos conectamos em busca da nossa motivação: construir o futuro da mobilidade sustentável. É por meio da valorização da individualidade de cada um que impulsionamos o nosso movimento para conquistar resultados extraordinários, desenvolver nossas operações e criar soluções para os nossos clientes."
-  },
-  {
-   "id": "Gupy-12927547",
-   "titulo": "KEY ACCOUNT HUNTER",
-   "empresa": "Funcional Health Tech",
+   "id": "Gupy-12946240",
+   "titulo": "ANALISTA NOVOS NEGÓCIOS III",
+   "empresa": "Tecban",
    "local": "São Paulo",
    "modelo": "hybrid",
-   "publicada": "2026-11-23",
-   "visto_em": "2026-11-23",
-   "link": "https://funcionalhealthtech.gupy.io/job/eyJqb2JJZCI6MTI5Mjc1NDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "publicada": "2026-11-27",
+   "visto_em": "2026-11-30",
+   "link": "https://tecban.gupy.io/job/eyJqb2JJZCI6MTI5NDYyNDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "fonte": "Gupy",
    "nota": 0,
-   "resumo": "A Funcional Health Tech é movida pela certeza de que a Saúde é o pilar principal da vida das pessoas, por isso quebramos barreiras para promovê-la de forma sustentável. Para realizar nosso propósito, inovamos todos os dias unindo pessoas, tecnologia e dados para prover o ecossistema da saúde com soluções que geram eficiência e sustentabilidade em toda a cadeia. Aqui, você irá participar, de maneir"
+   "resumo": "A área de Novos Negócios tem como missão identificar, estruturar e desenvolver novas oportunidades estratégicas de produto e modelos de negócio, combinando análise de mercado, construção de business cases e validação prática por meio de MVPs e pilotos com clientes. Responsabilidades e atribuições Realizar análises de mercado, competitividade e tendências, incluindo estimativas de TAM, SAM e SOM; E"
+  },
+  {
+   "id": "Gupy-12946239",
+   "titulo": "ANALISTA NOVOS NEGÓCIOS III - (Produtos, Experiência do Cliente e Go-to-Market)",
+   "empresa": "Tecban",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-11-27",
+   "visto_em": "2026-11-30",
+   "link": "https://tecban.gupy.io/job/eyJqb2JJZCI6MTI5NDYyMzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 0,
+   "resumo": "A área de Novos Negócios tem como missão identificar, estruturar e desenvolver novas oportunidades estratégicas de produto e modelos de negócio, combinando entendimento das necessidades dos clientes, desenvolvimento de soluções e validação prática por meio de MVPs e pilotos. Responsabilidades e atribuições Conduzir product discovery, identificando dores de clientes e oportunidades de novos produto"
   }
  ]
 }
