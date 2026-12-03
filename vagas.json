@@ -1,6 +1,6 @@
 {
- "atualizado_em": "02/12/2026 às 04:59",
- "hoje": "2026-12-02",
+ "atualizado_em": "03/12/2026 às 09:37",
+ "hoje": "2026-12-03",
  "vagas": [
   {
    "id": "Gupy-12949630",
@@ -29,6 +29,32 @@
    "resumo": "Estamos em busca de profissionais interessados em atuar como Analista de Mercado Sênior para integrar nosso Time de Águias com responsabilidade de maximizar a receita das rotas domésticas por meio da previsão da demanda dos voos e da otimização dos preços das passagens. Esta é uma posição estratégica para a companhia, que exige uma visão transversal do negócio para propor continuamente melhorias e"
   },
   {
+   "id": "Gupy-12965486",
+   "titulo": "Analista de Pricing SR",
+   "empresa": "Nitro Agro",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-12-02",
+   "visto_em": "2026-12-03",
+   "link": "https://nitroagro.gupy.io/job/eyJqb2JJZCI6MTI5NjU0ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 5,
+   "resumo": "Na Nitro somos apaixonados pelo que fazemos, agimos com senso de dono e valorizamos a vida. Acreditamos na importância da sustentabilidade, agimos sempre com responsabilidade e segurança. Somos parceiros dos nossos clientes e buscamos levar excelência à sociedade por meio de produtos, serviços e processos que promovem soluções, brilho e vida. Nossa Gente é nossa motivação, atraímos e desenvolvemos"
+  },
+  {
+   "id": "Gupy-12965445",
+   "titulo": "Analista de Pricing PL",
+   "empresa": "Nitro Agro",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-12-02",
+   "visto_em": "2026-12-03",
+   "link": "https://nitroagro.gupy.io/job/eyJqb2JJZCI6MTI5NjU0NDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 5,
+   "resumo": "Na Nitro somos apaixonados pelo que fazemos, agimos com senso de dono e valorizamos a vida. Acreditamos na importância da sustentabilidade, agimos sempre com responsabilidade e segurança. Somos parceiros dos nossos clientes e buscamos levar excelência à sociedade por meio de produtos, serviços e processos que promovem soluções, brilho e vida. Nossa Gente é nossa motivação, atraímos e desenvolvemos"
+  },
+  {
    "id": "Gupy-12956955",
    "titulo": "Analista de Inteligência de Negócios Sênior",
    "empresa": "estadao",
@@ -55,43 +81,17 @@
    "resumo": "Unidade de Negócio: Sem PararLocal de trabalho: Pinheiros/São PauloModelo de trabalho: Híbrido 2x3 (ida ao escritório duas vezes na semana)Objetivos do cargo que você irá atuar: Buscamos um(a) com perfil analítico e orientado a dados, dinâmico e com facilidade para lidar com diferentes sistemas, para estruturar e conduzir toda a camada de dados da área de Compras do grupo e atuar na gestão de indi"
   },
   {
-   "id": "Gupy-12945237",
-   "titulo": "Analista de Dados Pleno",
-   "empresa": "Genial Investimentos",
+   "id": "Gupy-12973913",
+   "titulo": "Analista de BI Pleno (Atendimento Publicitário)",
+   "empresa": "LOUD",
    "local": "São Paulo",
    "modelo": "hybrid",
-   "publicada": "2026-11-25",
-   "visto_em": "2026-11-25",
-   "link": "https://genial.gupy.io/job/eyJqb2JJZCI6MTI5NDUyMzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "publicada": "2026-12-02",
+   "visto_em": "2026-12-03",
+   "link": "https://loud.gupy.io/job/eyJqb2JJZCI6MTI5NzM5MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "fonte": "Gupy",
    "nota": 4,
-   "resumo": "A Genial Investimentos é uma das maiores plataformas de investimentos do Brasil. Com mais de 2 milhões de clientes, estamos presentes em todo o país por meio de nossos escritórios e assessores parceiros. Nascemos com um propósito claro: democratizar o acesso ao mercado financeiro, oferecendo produtos, serviços e tecnologia de ponta para todos os perfis de investidor — do iniciante ao profissional."
-  },
-  {
-   "id": "Gupy-12938282",
-   "titulo": "Analista de Dados Sênior",
-   "empresa": "Confidencial",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-25",
-   "visto_em": "2026-11-25",
-   "link": "https://vagas-confidenciais-pagina.gupy.io/job/eyJqb2JJZCI6MTI5MzgyODIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 4,
-   "resumo": "Estamos em busca de um(a) Analista de Dados & Analytics para atuar em uma posição estratégica e hands-on, com foco na coleta, estruturação, tratamento e análise de grandes volumes de dados.A pessoa será responsável por desenvolver modelos, dashboards e análises que transformem dados em informações relevantes para o negócio, contribuindo diretamente para a tomada de decisão e identificação de oport"
-  },
-  {
-   "id": "Gupy-12912280",
-   "titulo": "Analista de Pricing Pleno",
-   "empresa": "SPC Brasil",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-25",
-   "visto_em": "2026-11-25",
-   "link": "https://spcbrasil.gupy.io/job/eyJqb2JJZCI6MTI5MTIyODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 4,
-   "resumo": "SPC Brasil: Há mais de 70 anos conectando dados, negócios e oportunidades! Aqui no SPC Brasil, transformamos dados em inteligência para ajudar empresas e consumidores a tomarem decisões mais seguras, estratégicas e eficientes. Ao longo da nossa trajetória, evoluímos de uma referência em informações de crédito para uma das maiores datatechs do país, combinando tecnologia, inovação e conhecimento pa"
+   "resumo": "A LOUD nasceu para conectar pessoas, quebrar barreiras e construir cultura por meio dos games e do entretenimento digital.Hoje, somos um ecossistema que une conteúdo, inovação e comunidade em escala global. Nosso trabalho é guiado por criatividade, excelência e pela vontade constante de fazer melhor.Se você quer trabalhar em um ambiente que mistura performance, cultura digital e ambição global, se"
   },
   {
    "id": "Gupy-12950412",
@@ -107,19 +107,6 @@
    "resumo": "A Cogna é a maior e mais completa organização de soluções educacionais do Brasil. Com atuação dos 2 aos 100 anos, reúne negócios de Educação Básica, Ensino Superior e Educação Continuada, combinando conteúdo, tecnologia, dados e conhecimento pedagógico para oferecer experiências de aprendizagem cada vez mais relevantes e personalizadas. Presente em todo o país, a companhia tem como propósito impul"
   },
   {
-   "id": "Gupy-12946270",
-   "titulo": "Analista Comercial Pleno | Mercado de Energia ",
-   "empresa": "Thymos Energia",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-25",
-   "visto_em": "2026-11-26",
-   "link": "https://thymosenergia.gupy.io/job/eyJqb2JJZCI6MTI5NDYyNzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 3,
-   "resumo": "Na Thymos, acreditamos que atuar no setor elétrico vai muito além de oferecer soluções — é construir relacionamentos de confiança e ajudar nossos clientes a tomar decisões estratégicas que gerem valor para seus negócios.Nosso time Comercial tem papel fundamental nessa missão: identificar oportunidades, entender as necessidades dos clientes e conectar desafios de mercado às soluções que desenvolvem"
-  },
-  {
    "id": "Gupy-12941708",
    "titulo": "Analista de Dados – Produtos e Estratégia Comercial",
    "empresa": "Viacerta Financeira",
@@ -131,6 +118,19 @@
    "fonte": "Gupy",
    "nota": 3,
    "resumo": "A Viacerta Financeira é uma instituição financeira regulada pelo Banco Central, que oferece financiamentos e empréstimos, com e sem garantia, por meio de redes de varejo, correspondentes bancários, lojas próprias e canais digitais. Estamos buscando uma pessoa Analista de Dados para integrar nossa área de Estratégia Comercial, apoiando a evolução dos nossos produtos financeiros e a tomada de decisõ"
+  },
+  {
+   "id": "Gupy-12955058",
+   "titulo": "Analista de Dados e Automação Sênior (Foco em Prevenção a Fraudes)",
+   "empresa": "Caju",
+   "local": "",
+   "modelo": "remote",
+   "publicada": "2026-12-03",
+   "visto_em": "2026-12-03",
+   "link": "https://caju.gupy.io/job/eyJqb2JJZCI6MTI5NTUwNTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 3,
+   "resumo": "A Caju é uma empresa brasileira de tecnologia, que busca dar mais sabor à vida profissional, transformando a relação entre empresas e colaboradores por meio de soluções mais inovadoras e seguras como o Cartão Multi Benefícios, Solução em Despesas Corporativas, Premiações e Caju Ciclos.Aqui na Caju, aprendemos sempre, e nos tornamos cada vez melhores em um ambiente colaborativo e divertido!São muit"
   },
   {
    "id": "Gupy-12954636",
@@ -172,6 +172,32 @@
    "resumo": "A Unidas, integrante do grupo Brookfield, é uma das maiores empresas do setor de mobilidade no Brasil.Conta com cerca de 100 mil ativos entre veículos leves, caminhões, máquinas e equipamentos pesados, e oferece uma plataforma completa de soluções de gestão e locação de veículos, operações e manutenção, trazendo economia e praticidade para pessoas e empresas em todo o país.Conta também com mais de"
   },
   {
+   "id": "Gupy-12972632",
+   "titulo": "Analista de Sustentabilidade Pleno ( vaga também para PcD e reabilitados do INSS) ",
+   "empresa": "ISA ENERGIA BRASIL",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-12-02",
+   "visto_em": "2026-12-03",
+   "link": "https://isaenergiabrasil.gupy.io/job/eyJqb2JJZCI6MTI5NzI2MzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 3,
+   "resumo": "Quem somos?Somos a empresa pioneira no desenvolvimento de inovações que contribuem com a transição energética, a ISA ENERGIA BRASIL é formada por mais de 1.600 colaboradores e atua em 18 Estados do Brasil, operando uma rede de transmissão por onde trafegam cerca de 30% de toda a energia elétrica transmitida no País e aproximadamente 95% no Estado de São Paulo.A companhia está comprometida em contr"
+  },
+  {
+   "id": "Himalayas-https://himalayas.app/companies/v4-company/jobs/analista-de-bi-pleno-v4-ferraz-piai-co",
+   "titulo": "Analista de BI - Pleno | V4 Ferraz Piai & Co.",
+   "empresa": "V4 Company",
+   "local": "Brazil",
+   "modelo": "remote",
+   "publicada": "2026-12-03",
+   "visto_em": "2026-12-03",
+   "link": "https://himalayas.app/companies/v4-company/jobs/analista-de-bi-pleno-v4-ferraz-piai-co?utm_source=api",
+   "fonte": "Himalayas",
+   "nota": 3,
+   "resumo": "Na V4 Company, acreditamos que dados são o motor da performance. Nosso time de BI analisa, modela e entrega informações valiosas para otimizar resultados e potencializar negócios. 💡 Nosso jeito de trabalhar: Cultura de transparência e troca constante de conhecimento. Ambiente colaborativo – aqui, todo mundo cresce junto. Estrutura horizontal, com autonomia para testar e inovar. Se você tem um olha"
+  },
+  {
    "id": "Gupy-12958837",
    "titulo": "Analista Sênior de Inteligência de Mercado e Dados ",
    "empresa": "Anbima",
@@ -198,30 +224,69 @@
    "resumo": "A RPE é a fintech líder no varejo nacional, especializada em soluções completas de BaaS (Banking as a Service) e crédito digital. Nós não apenas processamos cartões; nós empoderamos o varejista com autonomia, segurança e inteligência de ponta a ponta.Nossa atuação transforma o crédito em um vetor estratégico de crescimento. Através do Private Label, permitimos que grandes marcas tenham controle to"
   },
   {
-   "id": "Gupy-12947639",
-   "titulo": "Analista Sênior de Business Development ",
-   "empresa": "Confidencial",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-26",
-   "visto_em": "2026-11-26",
-   "link": "https://escritorio-confidencial.gupy.io/job/eyJqb2JJZCI6MTI5NDc2MzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "id": "Gupy-12973870",
+   "titulo": "Closer Sênior | Executivo(a) de Novos Negócios",
+   "empresa": "Buzzmonitor",
+   "local": "",
+   "modelo": "remote",
+   "publicada": "2026-12-02",
+   "visto_em": "2026-12-03",
+   "link": "https://buzzmonitor.gupy.io/job/eyJqb2JJZCI6MTI5NzM4NzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "fonte": "Gupy",
    "nota": 2,
-   "resumo": "Buscamos um(a) profissional para atuar na área de Business Development, com foco no desenvolvimento de negócios, inteligência de mercado e apoio às estratégias de crescimento da empresa. Responsabilidades e atribuiçõesDesenvolvimento de Negócios, com foco na gestão de CRM;Gerenciar e aprimorar o CRM, mantendo a base de clientes e oportunidades atualizada e organizada;Desenvolver estratégias de rel"
+   "resumo": "A Buzzmonitor é uma plataforma de Social Listening, Atendimento e Inteligência Artificial que ajuda marcas a transformar dados e interações nas redes sociais em inteligência estratégica e oportunidades de negócio. Somos pioneiros na aplicação de IA generativa ao dia a dia de empresas que buscam evoluir sua gestão de marca e relacionamento com clientes.Temos uma cultura de startup, com autonomia, a"
   },
   {
-   "id": "Gupy-12941728",
-   "titulo": "12941728 - Gerente de Operações e Novos Negócios",
-   "empresa": "MTP Métodos e Tecnologia – Brasil",
+   "id": "Gupy-12974981",
+   "titulo": "Analista de M&A Sênior",
+   "empresa": "Núclea",
    "local": "São Paulo",
    "modelo": "hybrid",
-   "publicada": "2026-11-25",
-   "visto_em": "2026-11-25",
-   "link": "https://mtpbrasil.gupy.io/job/eyJqb2JJZCI6MTI5NDE3MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "publicada": "2026-12-02",
+   "visto_em": "2026-12-03",
+   "link": "https://nuclea.gupy.io/job/eyJqb2JJZCI6MTI5NzQ5ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 2,
+   "resumo": "Faça parte de um time que gera valor!Nascemos em 2001 para transformar a infraestrutura do sistema financeiro brasileiro. Desde então, nos tornamos referência em tecnologia e dados, desenvolvendo soluções que movimentam trilhões de reais em transações com segurança, eficiência e inteligência.Somos especialistas em registro de ativos, pagamentos digitais e dados que viram decisões estratégicas. Aqu"
+  },
+  {
+   "id": "Gupy-12975656",
+   "titulo": "Vendedor Sênior - Key Account SPI | Ribeirão Preto - SP",
+   "empresa": "Santa Helena Indústria de Alimentos S/A",
+   "local": "",
+   "modelo": "remote",
+   "publicada": "2026-12-02",
+   "visto_em": "2026-12-03",
+   "link": "https://santahelena.gupy.io/job/eyJqb2JJZCI6MTI5NzU2NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 2,
+   "resumo": "Estamos em busca de um(a) Vendedor(a) Sênior – Key Account para atuar na gestão estratégica de grandes redes supermercadistas da região de São Paulo Interior, sendo responsável pelo relacionamento e desenvolvimento de clientes estratégicos como Savegnago, Pague Menos e Jaú Serve.Esse profissional será responsável por construir parcerias comerciais de longo prazo, identificar oportunidades de cresc"
+  },
+  {
+   "id": "Gupy-12972762",
+   "titulo": "Coordenador(a) de Planejamento Estratégico - Manutenção - São Paulo/SP - Acessível também para Pessoas com Deficiência. ",
+   "empresa": "GOL Linhas Aéreas",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-12-02",
+   "visto_em": "2026-12-03",
+   "link": "https://golcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5NzI3NjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "fonte": "Gupy",
    "nota": 1,
-   "resumo": "A MTP – Métodos e Tecnologia é uma multinacional espanhola com 28 anos de atuação, presente em mais de 21 países, com sedes no Brasil, Espanha e México. Somos especialistas em Digital Business Assurance, unindo estratégia, tecnologia e inovação para apoiar grandes empresas em sua jornada de transformação digital. Com mais de 80 clientes ativos nos setores de Finanças, Seguros, Telecom, Indústria, "
+   "resumo": "Estamos em busca de um(a) Coordenador(a) de Planejamento Estratégico para liderar a reestruturação e o desenvolvimento do time responsável por desenhar os próximos 5 anos de manutenção da Companhia, com papel central na construção do orçamento do ano seguinte. A posição terá papel central em um momento de transformação da área: a automação de grande parte do trabalho operacional do planejamento es"
+  },
+  {
+   "id": "Himalayas-https://himalayas.app/companies/alignerr/jobs/trading-operations-specialist",
+   "titulo": "Trading Operations Specialist",
+   "empresa": "Alignerr",
+   "local": "",
+   "modelo": "remote",
+   "publicada": "2026-12-03",
+   "visto_em": "2026-12-03",
+   "link": "https://himalayas.app/companies/alignerr/jobs/trading-operations-specialist?utm_source=api",
+   "fonte": "Himalayas",
+   "nota": 1,
+   "resumo": "Trading Operations Specialist (AI Training) About the Role What if your hard-won knowledge of trading operations and market mechanics could directly shape how AI understands one of the most complex domains in finance? We're looking for Trading Operations Specialists to evaluate, validate, and improve AI-generated content related to trade processing, market structure, and operational workflows — he"
   },
   {
    "id": "Gupy-12803697",
