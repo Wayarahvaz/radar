@@ -1,20 +1,7 @@
 {
- "atualizado_em": "03/12/2026 às 09:37",
- "hoje": "2026-12-03",
+ "atualizado_em": "04/12/2026 às 16:04",
+ "hoje": "2026-12-04",
  "vagas": [
-  {
-   "id": "Gupy-12949630",
-   "titulo": "Analista de Revenue Management Pleno - Pricing - Acessível também para Pessoas com Deficiência",
-   "empresa": "GOL Linhas Aéreas",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-26",
-   "visto_em": "2026-11-26",
-   "link": "https://golcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5NDk2MzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 6,
-   "resumo": "A área de Pricing e Revenue Management é responsável por maximizar a receita da companhia por meio da gestão estratégica de preços, inventário e demanda, assegurando a melhor combinação entre ocupação, rentabilidade e competitividade nos diversos mercados em que atuamos. Dentro desse contexto, o time de Estratégia e Desenvolvimento de Revenue Management atua na evolução contínua dos processos, met"
-  },
   {
    "id": "Gupy-12970403",
    "titulo": "Analista de Mercado Sênior - Acessível também para Pessoas com Deficiência",
@@ -68,17 +55,43 @@
    "resumo": "Atuação com SQL (bancos relacionais e data lake), BI (Power BI, Looker ou Tableau) e análise de cohorts para métricas de assinatura (Churn, LTV, retenção e engajamento). Foco em qualidade de dados, automação de relatórios e apoio decisório para Produto, CRM, Marketing e Diretoria. Responsabilidades e atribuições Extração e modelagem de dados: construir queries complexas em SQL para extrair e estru"
   },
   {
-   "id": "Gupy-12950508",
-   "titulo": "Analista de Dados e Performance de Compras Pleno",
-   "empresa": "Sem Parar Corpay",
+   "id": "Gupy-12987355",
+   "titulo": "Analista de Dados Sênior - AMD GSC (Automotive Global Support Centre)",
+   "empresa": "ipsosbrasil",
    "local": "São Paulo",
    "modelo": "hybrid",
-   "publicada": "2026-11-26",
-   "visto_em": "2026-11-26",
-   "link": "https://semparar.gupy.io/job/eyJqb2JJZCI6MTI5NTA1MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "publicada": "2026-12-04",
+   "visto_em": "2026-12-04",
+   "link": "https://ipsosbrasil.gupy.io/job/eyJqb2JJZCI6MTI5ODczNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "fonte": "Gupy",
    "nota": 4,
-   "resumo": "Unidade de Negócio: Sem PararLocal de trabalho: Pinheiros/São PauloModelo de trabalho: Híbrido 2x3 (ida ao escritório duas vezes na semana)Objetivos do cargo que você irá atuar: Buscamos um(a) com perfil analítico e orientado a dados, dinâmico e com facilidade para lidar com diferentes sistemas, para estruturar e conduzir toda a camada de dados da área de Compras do grupo e atuar na gestão de indi"
+   "resumo": "Na Ipsos Brasil, buscamos um(a) profissional curioso(a), organizado(a), proativo(a) para atuar como um Analista de Dados com foco em Power BI e Modelos Semânticos para projetar, construir e manter soluções de dados de ponta a ponta que apoiem pesquisas e insights de negócios em toda a organização de nossos clientes.Essa pessoa terá a oportunidade de atuar com modelagem de dados, processos ETL, pip"
+  },
+  {
+   "id": "Gupy-12983516",
+   "titulo": "Analista de Dados Sr - Collection",
+   "empresa": "Omni&co",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-12-03",
+   "visto_em": "2026-12-04",
+   "link": "https://vemseromni.gupy.io/job/eyJqb2JJZCI6MTI5ODM1MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 4,
+   "resumo": "A Omni&CoSomos uma empresa em constante transformaçãoA Omni, presente há 32 anos no mercado, é uma instituição sólida e reconhecida por possui um dos melhores serviços de crédito do Brasil. Temos orgulho da nossa importância para pessoas com menor acesso a crédito. Por isso, empenhamos toda dedicação e responsabilidade para seguirmos adiante sempre, melhorando a Vida das PessoasNos dedicamos ao de"
+  },
+  {
+   "id": "Gupy-12955821",
+   "titulo": "ANALISTA DE DADOS SR, HÍBRIDA - SÃO PAULO/SP.",
+   "empresa": "Cogna Educação",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-11-30",
+   "visto_em": "2026-12-04",
+   "link": "https://cogna.gupy.io/job/eyJqb2JJZCI6MTI5NTU4MjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 4,
+   "resumo": "Somos a Saber, uma das maiores impulsionadoras da qualidade na educação pública no Brasil.Nós fazemos parte da Cogna, a maior e mais completa empresa de educação do Brasil e o 36º maior grupo editorial do mundo.Atuamos com o propósito de transformar a educação pública e levamos ensino de qualidade e inovação a mais de 22 milhões de estudantes, 1,5 milhão de professores e 112 mil escolas da rede pú"
   },
   {
    "id": "Gupy-12973913",
@@ -94,30 +107,30 @@
    "resumo": "A LOUD nasceu para conectar pessoas, quebrar barreiras e construir cultura por meio dos games e do entretenimento digital.Hoje, somos um ecossistema que une conteúdo, inovação e comunidade em escala global. Nosso trabalho é guiado por criatividade, excelência e pela vontade constante de fazer melhor.Se você quer trabalhar em um ambiente que mistura performance, cultura digital e ambição global, se"
   },
   {
-   "id": "Gupy-12950412",
-   "titulo": "ESPECIALISTA DE INTELIGÊNCIA DE MERCADO",
-   "empresa": "Cogna Educação",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-26",
-   "visto_em": "2026-11-26",
-   "link": "https://cogna.gupy.io/job/eyJqb2JJZCI6MTI5NTA0MTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 3,
-   "resumo": "A Cogna é a maior e mais completa organização de soluções educacionais do Brasil. Com atuação dos 2 aos 100 anos, reúne negócios de Educação Básica, Ensino Superior e Educação Continuada, combinando conteúdo, tecnologia, dados e conhecimento pedagógico para oferecer experiências de aprendizagem cada vez mais relevantes e personalizadas. Presente em todo o país, a companhia tem como propósito impul"
-  },
-  {
-   "id": "Gupy-12941708",
-   "titulo": "Analista de Dados – Produtos e Estratégia Comercial",
-   "empresa": "Viacerta Financeira",
+   "id": "Gupy-12865010",
+   "titulo": "Analista de Dados Pleno ",
+   "empresa": "Quod",
    "local": "",
    "modelo": "remote",
-   "publicada": "2026-11-26",
-   "visto_em": "2026-11-26",
-   "link": "https://viacerta.gupy.io/job/eyJqb2JJZCI6MTI5NDE3MDgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "publicada": "2026-12-04",
+   "visto_em": "2026-12-04",
+   "link": "https://vempraquod.gupy.io/job/eyJqb2JJZCI6MTI4NjUwMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "fonte": "Gupy",
    "nota": 3,
-   "resumo": "A Viacerta Financeira é uma instituição financeira regulada pelo Banco Central, que oferece financiamentos e empréstimos, com e sem garantia, por meio de redes de varejo, correspondentes bancários, lojas próprias e canais digitais. Estamos buscando uma pessoa Analista de Dados para integrar nossa área de Estratégia Comercial, apoiando a evolução dos nossos produtos financeiros e a tomada de decisõ"
+   "resumo": "Quem SomosSomos uma datatech apaixonada por dados.Transformamos informações em insights para que você possa tomar as melhores decisões para o seu negócio.Estamos aqui para oferecer soluções que te ajudam a encontrar perfis de clientes que estejam buscando novas linhas de crédito, diminuir a sua exposição ao risco, e proteger sua empresa contra fraudes.Nosso amplo portfólio de soluções inovadoras, "
+  },
+  {
+   "id": "Gupy-12980474",
+   "titulo": "Analista de Dados Sênior - RevOps | Remoto ",
+   "empresa": "Aurum",
+   "local": "",
+   "modelo": "remote",
+   "publicada": "2026-12-03",
+   "visto_em": "2026-12-04",
+   "link": "https://aurum.gupy.io/job/eyJqb2JJZCI6MTI5ODA0NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 3,
+   "resumo": "Em primeiro lugar, queremos te contar um pouco mais sobre quem somos. Vamos lá?Muito prazer, nós somos a Aurum! 🖤Somos uma empresa consolidada no mercado de softwares jurídicos. Utilizamos as tecnologias mais inovadoras para uma nova forma de advogar. Nosso trabalho ajuda milhares de pessoas advogadas a gerenciarem melhor suas tarefas e aumentarem sua produtividade no dia a dia. Legal, né?Quer sab"
   },
   {
    "id": "Gupy-12955058",
@@ -185,17 +198,17 @@
    "resumo": "Quem somos?Somos a empresa pioneira no desenvolvimento de inovações que contribuem com a transição energética, a ISA ENERGIA BRASIL é formada por mais de 1.600 colaboradores e atua em 18 Estados do Brasil, operando uma rede de transmissão por onde trafegam cerca de 30% de toda a energia elétrica transmitida no País e aproximadamente 95% no Estado de São Paulo.A companhia está comprometida em contr"
   },
   {
-   "id": "Himalayas-https://himalayas.app/companies/v4-company/jobs/analista-de-bi-pleno-v4-ferraz-piai-co",
-   "titulo": "Analista de BI - Pleno | V4 Ferraz Piai & Co.",
-   "empresa": "V4 Company",
-   "local": "Brazil",
-   "modelo": "remote",
+   "id": "Gupy-12983083",
+   "titulo": "Coordenador(a) de Inteligência de Mercado ",
+   "empresa": "Copa Energia",
+   "local": "São Paulo",
+   "modelo": "hybrid",
    "publicada": "2026-12-03",
-   "visto_em": "2026-12-03",
-   "link": "https://himalayas.app/companies/v4-company/jobs/analista-de-bi-pleno-v4-ferraz-piai-co?utm_source=api",
-   "fonte": "Himalayas",
-   "nota": 3,
-   "resumo": "Na V4 Company, acreditamos que dados são o motor da performance. Nosso time de BI analisa, modela e entrega informações valiosas para otimizar resultados e potencializar negócios. 💡 Nosso jeito de trabalhar: Cultura de transparência e troca constante de conhecimento. Ambiente colaborativo – aqui, todo mundo cresce junto. Estrutura horizontal, com autonomia para testar e inovar. Se você tem um olha"
+   "visto_em": "2026-12-04",
+   "link": "https://carreirascopaenergia.gupy.io/job/eyJqb2JJZCI6MTI5ODMwODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 2,
+   "resumo": "Somos a Copa Energia, uma empresa brasileira, referência em soluções energéticas e à frente das próximas inovações do setor para construir um amanhã melhor a partir de uma matriz energética mais limpa.Através das nossas duas marcas, Copagaz e Liquigás, respondemos por 25% da distribuição de Gás Liquefeito de Petróleo (GLP) do Brasil. Possuímos operações em 25 estados e Distrito Federal e cerca de "
   },
   {
    "id": "Gupy-12958837",
@@ -263,6 +276,19 @@
    "resumo": "Estamos em busca de um(a) Vendedor(a) Sênior – Key Account para atuar na gestão estratégica de grandes redes supermercadistas da região de São Paulo Interior, sendo responsável pelo relacionamento e desenvolvimento de clientes estratégicos como Savegnago, Pague Menos e Jaú Serve.Esse profissional será responsável por construir parcerias comerciais de longo prazo, identificar oportunidades de cresc"
   },
   {
+   "id": "Gupy-12973653",
+   "titulo": "Gerente de Relações Brasil Estados Unidos e Sustentabilidade - São Paulo",
+   "empresa": "Amcham Carreiras",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-12-02",
+   "visto_em": "2026-12-04",
+   "link": "https://amchamcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5NzM2NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 2,
+   "resumo": "Estamos em busca de uma pessoa para atuar como Gerente de Relações Brasil–Estados Unidos e Sustentabilidade, em nossa área de Políticas Públicas e Relações Governamentais.Você atuará em agendas estratégicas de relações bilaterais entre Brasil e Estados Unidos, sustentabilidade e energia, atuando na defesa dos interesses do setor empresarial, na construção de posicionamentos institucionais e na art"
+  },
+  {
    "id": "Gupy-12972762",
    "titulo": "Coordenador(a) de Planejamento Estratégico - Manutenção - São Paulo/SP - Acessível também para Pessoas com Deficiência. ",
    "empresa": "GOL Linhas Aéreas",
@@ -276,30 +302,56 @@
    "resumo": "Estamos em busca de um(a) Coordenador(a) de Planejamento Estratégico para liderar a reestruturação e o desenvolvimento do time responsável por desenhar os próximos 5 anos de manutenção da Companhia, com papel central na construção do orçamento do ano seguinte. A posição terá papel central em um momento de transformação da área: a automação de grande parte do trabalho operacional do planejamento es"
   },
   {
-   "id": "Himalayas-https://himalayas.app/companies/alignerr/jobs/trading-operations-specialist",
-   "titulo": "Trading Operations Specialist",
-   "empresa": "Alignerr",
+   "id": "Gupy-12988442",
+   "titulo": "Business Development Manager (4849)",
+   "empresa": "Keep Simple",
+   "local": "",
+   "modelo": "remote",
+   "publicada": "2026-12-04",
+   "visto_em": "2026-12-04",
+   "link": "https://keepsimple.gupy.io/job/eyJqb2JJZCI6MTI5ODg0NDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 0,
+   "resumo": "Hello Business Development Manager! 😎Are you looking for a new challenge with an international company? Your next career opportunity is here!Our client, Fast Lane, is one of the world's leading providers of official training in Information and Communications Technology (ICT).An exciting opportunity for professional growth, with compensation above market rates! 🚀Check out the requirements below 👇🏽 "
+  },
+  {
+   "id": "Gupy-12989894",
+   "titulo": "Representante de Desenvolvimento de negócios (BDR) - Exclusivo para pessoas com deficiência",
+   "empresa": "Gupy",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-12-04",
+   "visto_em": "2026-12-04",
+   "link": "https://vempra.gupy.io/job/eyJqb2JJZCI6MTI5ODk4OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 0,
+   "resumo": "A Gupy é uma empresa de tecnologia que une um grupo de pessoas desenvolvedoras, engenheiras e cientistas apaixonados em gerar inovação. Somos movidos por grandes desafios e precisamos de pessoas que amem tecnologia, aprendizado constante, e que tenham muita gana para nos ajudarem a transformar a Gupy na melhor e maior empresa de Recrutamento Tech do Brasil.Estamos crescendo muito rápido e criando "
+  },
+  {
+   "id": "Gupy-12960858",
+   "titulo": "Representante de Desenvolvimento de negócios (BDR)",
+   "empresa": "Gupy",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-12-04",
+   "visto_em": "2026-12-04",
+   "link": "https://vempra.gupy.io/job/eyJqb2JJZCI6MTI5NjA4NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 0,
+   "resumo": "A Gupy é uma empresa de tecnologia que une um grupo de pessoas desenvolvedoras, engenheiras e cientistas apaixonados em gerar inovação. Somos movidos por grandes desafios e precisamos de pessoas que amem tecnologia, aprendizado constante, e que tenham muita gana para nos ajudarem a transformar a Gupy na melhor e maior empresa de Recrutamento Tech do Brasil.Estamos crescendo muito rápido e criando "
+  },
+  {
+   "id": "Gupy-12923013",
+   "titulo": "Auxiliar de Escritório - Desenvolvimento de Negócios",
+   "empresa": "VAGAS CONFIDENCIAIS",
    "local": "",
    "modelo": "remote",
    "publicada": "2026-12-03",
-   "visto_em": "2026-12-03",
-   "link": "https://himalayas.app/companies/alignerr/jobs/trading-operations-specialist?utm_source=api",
-   "fonte": "Himalayas",
-   "nota": 1,
-   "resumo": "Trading Operations Specialist (AI Training) About the Role What if your hard-won knowledge of trading operations and market mechanics could directly shape how AI understands one of the most complex domains in finance? We're looking for Trading Operations Specialists to evaluate, validate, and improve AI-generated content related to trade processing, market structure, and operational workflows — he"
-  },
-  {
-   "id": "Gupy-12803697",
-   "titulo": "Gerente de Planejamento Estratégico Comercial",
-   "empresa": "Snack Content",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-26",
-   "visto_em": "2026-11-27",
-   "link": "https://snackcontent.gupy.io/job/eyJqb2JJZCI6MTI4MDM2OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "visto_em": "2026-12-04",
+   "link": "https://vagasconfi.gupy.io/job/eyJqb2JJZCI6MTI5MjMwMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "fonte": "Gupy",
    "nota": 0,
-   "resumo": "Buscamos uma pessoa Gerente de Planejamento Estratégico para liderar a construção das estratégias comerciais e de campanhas de TikTok Shop para as diferentes divisões e marcas do grupo L’Oréal. Essa pessoa será responsável por conectar insights de Dados, direcionamentos de Shop e oportunidades das diferentes frentes, transformando-os em planos estratégicos integrados, alinhados aos objetivos de ne"
+   "resumo": "Faça parte do nosso time de Desenvolvimento de Negócios!Responsabilidades e atribuiçõesAcompanhamento e auxilio dos analistas em demandas diárias;Cotações de frete internacional em todos os modais;Cadastro de Clientes no Broker;Apoio as demais areas.Requisitos e qualificaçõesEscolaridade mínima: Ensino Médio completo.Escolaridade desejável: Cursando ensino superior.Desejável: InglêsInformações adi"
   },
   {
    "id": "Gupy-12946240",
