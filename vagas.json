@@ -1,6 +1,6 @@
 {
- "atualizado_em": "04/12/2026 às 16:04",
- "hoje": "2026-12-04",
+ "atualizado_em": "07/12/2026 às 20:50",
+ "hoje": "2026-12-07",
  "vagas": [
   {
    "id": "Gupy-12970403",
@@ -42,19 +42,6 @@
    "resumo": "Na Nitro somos apaixonados pelo que fazemos, agimos com senso de dono e valorizamos a vida. Acreditamos na importância da sustentabilidade, agimos sempre com responsabilidade e segurança. Somos parceiros dos nossos clientes e buscamos levar excelência à sociedade por meio de produtos, serviços e processos que promovem soluções, brilho e vida. Nossa Gente é nossa motivação, atraímos e desenvolvemos"
   },
   {
-   "id": "Gupy-12956955",
-   "titulo": "Analista de Inteligência de Negócios Sênior",
-   "empresa": "estadao",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-27",
-   "visto_em": "2026-11-30",
-   "link": "https://estadao.gupy.io/job/eyJqb2JJZCI6MTI5NTY5NTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 4,
-   "resumo": "Atuação com SQL (bancos relacionais e data lake), BI (Power BI, Looker ou Tableau) e análise de cohorts para métricas de assinatura (Churn, LTV, retenção e engajamento). Foco em qualidade de dados, automação de relatórios e apoio decisório para Produto, CRM, Marketing e Diretoria. Responsabilidades e atribuições Extração e modelagem de dados: construir queries complexas em SQL para extrair e estru"
-  },
-  {
    "id": "Gupy-12987355",
    "titulo": "Analista de Dados Sênior - AMD GSC (Automotive Global Support Centre)",
    "empresa": "ipsosbrasil",
@@ -79,19 +66,6 @@
    "fonte": "Gupy",
    "nota": 4,
    "resumo": "A Omni&CoSomos uma empresa em constante transformaçãoA Omni, presente há 32 anos no mercado, é uma instituição sólida e reconhecida por possui um dos melhores serviços de crédito do Brasil. Temos orgulho da nossa importância para pessoas com menor acesso a crédito. Por isso, empenhamos toda dedicação e responsabilidade para seguirmos adiante sempre, melhorando a Vida das PessoasNos dedicamos ao de"
-  },
-  {
-   "id": "Gupy-12955821",
-   "titulo": "ANALISTA DE DADOS SR, HÍBRIDA - SÃO PAULO/SP.",
-   "empresa": "Cogna Educação",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-30",
-   "visto_em": "2026-12-04",
-   "link": "https://cogna.gupy.io/job/eyJqb2JJZCI6MTI5NTU4MjEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 4,
-   "resumo": "Somos a Saber, uma das maiores impulsionadoras da qualidade na educação pública no Brasil.Nós fazemos parte da Cogna, a maior e mais completa empresa de educação do Brasil e o 36º maior grupo editorial do mundo.Atuamos com o propósito de transformar a educação pública e levamos ensino de qualidade e inovação a mais de 22 milhões de estudantes, 1,5 milhão de professores e 112 mil escolas da rede pú"
   },
   {
    "id": "Gupy-12973913",
@@ -146,45 +120,6 @@
    "resumo": "A Caju é uma empresa brasileira de tecnologia, que busca dar mais sabor à vida profissional, transformando a relação entre empresas e colaboradores por meio de soluções mais inovadoras e seguras como o Cartão Multi Benefícios, Solução em Despesas Corporativas, Premiações e Caju Ciclos.Aqui na Caju, aprendemos sempre, e nos tornamos cada vez melhores em um ambiente colaborativo e divertido!São muit"
   },
   {
-   "id": "Gupy-12954636",
-   "titulo": "Analista de Dados Sr. - Growth (Mídia e Aquisição)",
-   "empresa": "Omie",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-27",
-   "visto_em": "2026-11-30",
-   "link": "https://carreirasomie.gupy.io/job/eyJqb2JJZCI6MTI5NTQ2MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 3,
-   "resumo": "Na Omie, nosso propósito é trazer prosperidade para o ecossistema empreendedor brasileiro. Com os Agentes de IA integrados ao nosso ERP, queremos ajudar empreendedores a simplificar tarefas do dia a dia e ganhar tempo para cuidar do negócio.Somos uma das empresas de tecnologia que mais crescem no país e buscamos alguém que queira evoluir junto conosco, contribuindo diretamente para o sucesso dos n"
-  },
-  {
-   "id": "Gupy-12958260",
-   "titulo": "Analista de Negócios e Projetos Pleno | Business Analyst ",
-   "empresa": "Smarthis",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-28",
-   "visto_em": "2026-11-30",
-   "link": "https://smarthis.gupy.io/job/eyJqb2JJZCI6MTI5NTgyNjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 3,
-   "resumo": "Quem somos:A Smarthis é referência em transformação digital na América Latina, com atuação em mais de 25 países e um time de 200+ especialistas apaixonados por inovação. Nossa expertise está em soluções integradas de ponta a ponta, combinando: Inteligência Artificial Agentes Inteligentes (Agentic AI) Data & Analytics Automação e Orquestração de ProcessosTrabalhamos lado a lado com os maiores forne"
-  },
-  {
-   "id": "Gupy-12961219",
-   "titulo": "Coordenador(a) de Pricing Estratégico  ",
-   "empresa": "Unidas",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-30",
-   "visto_em": "2026-11-30",
-   "link": "https://unidas.gupy.io/job/eyJqb2JJZCI6MTI5NjEyMTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 3,
-   "resumo": "A Unidas, integrante do grupo Brookfield, é uma das maiores empresas do setor de mobilidade no Brasil.Conta com cerca de 100 mil ativos entre veículos leves, caminhões, máquinas e equipamentos pesados, e oferece uma plataforma completa de soluções de gestão e locação de veículos, operações e manutenção, trazendo economia e praticidade para pessoas e empresas em todo o país.Conta também com mais de"
-  },
-  {
    "id": "Gupy-12972632",
    "titulo": "Analista de Sustentabilidade Pleno ( vaga também para PcD e reabilitados do INSS) ",
    "empresa": "ISA ENERGIA BRASIL",
@@ -209,19 +144,6 @@
    "fonte": "Gupy",
    "nota": 2,
    "resumo": "Somos a Copa Energia, uma empresa brasileira, referência em soluções energéticas e à frente das próximas inovações do setor para construir um amanhã melhor a partir de uma matriz energética mais limpa.Através das nossas duas marcas, Copagaz e Liquigás, respondemos por 25% da distribuição de Gás Liquefeito de Petróleo (GLP) do Brasil. Possuímos operações em 25 estados e Distrito Federal e cerca de "
-  },
-  {
-   "id": "Gupy-12958837",
-   "titulo": "Analista Sênior de Inteligência de Mercado e Dados ",
-   "empresa": "Anbima",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-29",
-   "visto_em": "2026-11-30",
-   "link": "https://anbima.gupy.io/job/eyJqb2JJZCI6MTI5NTg4MzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 2,
-   "resumo": "Buscamos uma Analista de Inteligência de Mercados em Fundos de Investimentos com perfil analítico para atuar na geração mapear oportunidades de negócios, monitorar a concorrência e prever tendências macroeconômicas de inteligência de mercado para a indústria de fundos de investimento. O profissional será responsável por transformar grandes volumes de dados em análises, insights e narrativas que ap"
   },
   {
    "id": "Gupy-12857586",
@@ -302,6 +224,19 @@
    "resumo": "Estamos em busca de um(a) Coordenador(a) de Planejamento Estratégico para liderar a reestruturação e o desenvolvimento do time responsável por desenhar os próximos 5 anos de manutenção da Companhia, com papel central na construção do orçamento do ano seguinte. A posição terá papel central em um momento de transformação da área: a automação de grande parte do trabalho operacional do planejamento es"
   },
   {
+   "id": "Gupy-12941056",
+   "titulo": "Analista de Dados",
+   "empresa": "Votorantim Cimentos",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-12-07",
+   "visto_em": "2026-12-07",
+   "link": "https://votorantimcimentos.gupy.io/job/eyJqb2JJZCI6MTI5NDEwNTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 1,
+   "resumo": "Há 90 anos construímos o futuro do Brasil e da construção. Somos uma multinacional brasileira de construção e soluções sustentáveis, presente em 9 países, com mais de 13.900 pessoas. Aqui, o desenvolvimento é real: somos uma escola formadora, com mobilidade entre áreas e negócios, ambiente exigente e respeitoso, e carreiras construídas ao longo do tempo. Na Votorantim Cimentos, nada nasce pronto. "
+  },
+  {
    "id": "Gupy-12988442",
    "titulo": "Business Development Manager (4849)",
    "empresa": "Keep Simple",
@@ -354,30 +289,17 @@
    "resumo": "Faça parte do nosso time de Desenvolvimento de Negócios!Responsabilidades e atribuiçõesAcompanhamento e auxilio dos analistas em demandas diárias;Cotações de frete internacional em todos os modais;Cadastro de Clientes no Broker;Apoio as demais areas.Requisitos e qualificaçõesEscolaridade mínima: Ensino Médio completo.Escolaridade desejável: Cursando ensino superior.Desejável: InglêsInformações adi"
   },
   {
-   "id": "Gupy-12946240",
-   "titulo": "ANALISTA NOVOS NEGÓCIOS III",
-   "empresa": "Tecban",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-27",
-   "visto_em": "2026-11-30",
-   "link": "https://tecban.gupy.io/job/eyJqb2JJZCI6MTI5NDYyNDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
+   "id": "RemoteOK-1138553",
+   "titulo": "Business Development Representative",
+   "empresa": "Oscilar",
+   "local": "Latin America",
+   "modelo": "remote",
+   "publicada": "2026-12-04",
+   "visto_em": "2026-12-07",
+   "link": "https://remoteOK.com/remote-jobs/remote-business-development-representative-oscilar-1138553",
+   "fonte": "RemoteOK",
    "nota": 0,
-   "resumo": "A área de Novos Negócios tem como missão identificar, estruturar e desenvolver novas oportunidades estratégicas de produto e modelos de negócio, combinando análise de mercado, construção de business cases e validação prática por meio de MVPs e pilotos com clientes. Responsabilidades e atribuições Realizar análises de mercado, competitividade e tendências, incluindo estimativas de TAM, SAM e SOM; E"
-  },
-  {
-   "id": "Gupy-12946239",
-   "titulo": "ANALISTA NOVOS NEGÓCIOS III - (Produtos, Experiência do Cliente e Go-to-Market)",
-   "empresa": "Tecban",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-11-27",
-   "visto_em": "2026-11-30",
-   "link": "https://tecban.gupy.io/job/eyJqb2JJZCI6MTI5NDYyMzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 0,
-   "resumo": "A área de Novos Negócios tem como missão identificar, estruturar e desenvolver novas oportunidades estratégicas de produto e modelos de negócio, combinando entendimento das necessidades dos clientes, desenvolvimento de soluções e validação prática por meio de MVPs e pilotos. Responsabilidades e atribuições Conduzir product discovery, identificando dores de clientes e oportunidades de novos produto"
+   "resumo": "At Oscilar, we're building the most advanced AI Risk Decisioningâ¢ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud, credit, and compliance risk with the power of AI. If you're passionate about solving complex problems and making the internet safer for everyone, this is your place. Why Join Us? Mission-driven teams: Work alongside industry veterans fr"
   }
  ]
 }
