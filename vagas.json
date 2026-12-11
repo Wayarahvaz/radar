@@ -1,7 +1,33 @@
 {
- "atualizado_em": "09/12/2026 às 21:55",
- "hoje": "2026-12-09",
+ "atualizado_em": "11/12/2026 às 00:27",
+ "hoje": "2026-12-11",
  "vagas": [
+  {
+   "id": "Gupy-13016567",
+   "titulo": "Analista Sênior de Inteligência de Mercado e Estratégia",
+   "empresa": "Confidencial",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-12-10",
+   "visto_em": "2026-12-11",
+   "link": "https://vagasconfidenciais1.gupy.io/job/eyJqb2JJZCI6MTMwMTY1NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 5,
+   "resumo": "Somos uma empresa de grande porte com atuação nacional e forte presença em seu mercado. Valorizamos a excelência, a colaboração e a busca constante por resultados, oferecendo um ambiente dinâmico e oportunidades de desenvolvimento profissional.Responsabilidades e atribuições Missão da Posição Transformar dados e informações de mercado em análises, diagnósticos e recomendações estratégicas que apoi"
+  },
+  {
+   "id": "Gupy-13013279",
+   "titulo": "Power BI Data Analyst | Senior (Remote)",
+   "empresa": "Air Company",
+   "local": "",
+   "modelo": "remote",
+   "publicada": "2026-12-10",
+   "visto_em": "2026-12-11",
+   "link": "https://aircompany.gupy.io/job/eyJqb2JJZCI6MTMwMTMyNzksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 5,
+   "resumo": "SOMOS A AI/R, ESPECIALISTAS EM AGENTIC AIA AI/R é uma empresa de tecnologia que leva Agentic AI para o centro das operações de grandes players do mercado. Somos mais de 5.000 profissionais e unimos profundidade técnica e estratégia de negócio para entregar resultados mensuráveis em mais de 16 setores.Aqui, desenvolvimento faz parte do trabalho de todo dia. Cada profissional tem acesso a trilhas de"
+  },
   {
    "id": "Gupy-12987355",
    "titulo": "Analista de Dados Sênior - AMD GSC (Automotive Global Support Centre)",
@@ -14,19 +40,6 @@
    "fonte": "Gupy",
    "nota": 4,
    "resumo": "Na Ipsos Brasil, buscamos um(a) profissional curioso(a), organizado(a), proativo(a) para atuar como um Analista de Dados com foco em Power BI e Modelos Semânticos para projetar, construir e manter soluções de dados de ponta a ponta que apoiem pesquisas e insights de negócios em toda a organização de nossos clientes.Essa pessoa terá a oportunidade de atuar com modelagem de dados, processos ETL, pip"
-  },
-  {
-   "id": "Gupy-12983516",
-   "titulo": "Analista de Dados Sr - Collection",
-   "empresa": "Omni&co",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-12-03",
-   "visto_em": "2026-12-04",
-   "link": "https://vemseromni.gupy.io/job/eyJqb2JJZCI6MTI5ODM1MTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 4,
-   "resumo": "A Omni&CoSomos uma empresa em constante transformaçãoA Omni, presente há 32 anos no mercado, é uma instituição sólida e reconhecida por possui um dos melhores serviços de crédito do Brasil. Temos orgulho da nossa importância para pessoas com menor acesso a crédito. Por isso, empenhamos toda dedicação e responsabilidade para seguirmos adiante sempre, melhorando a Vida das PessoasNos dedicamos ao de"
   },
   {
    "id": "Gupy-12937021",
@@ -55,6 +68,19 @@
    "resumo": "Já pensou em trabalhar na Ipiranga?Na Ipiranga acreditamos que pessoas com brilho nos olhos, autênticas e engajadas são nosso diferencial competitivo! Atuamos com paixão e propósito, colocando o cliente no centro das nossas decisões. Valorizamos a autonomia, a abertura e a transparência, pois temos certo de que a verdade e o respeito fortalecem relações e geram confiança. Proporcionamos para nosso"
   },
   {
+   "id": "Gupy-12955581",
+   "titulo": "Pessoa Analista de Dados Sênior de Crédito",
+   "empresa": "Caju",
+   "local": "",
+   "modelo": "remote",
+   "publicada": "2026-12-10",
+   "visto_em": "2026-12-11",
+   "link": "https://caju.gupy.io/job/eyJqb2JJZCI6MTI5NTU1ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 3,
+   "resumo": "A Caju é uma empresa brasileira de tecnologia que busca dar mais sabor à vida profissional, transformando a relação entre empresas e colaboradores com soluções inovadoras e seguras, como o Cartão Multi Benefícios, Despesas Corporativas, Premiações e Caju Ciclos.Em 2026 lançamos o nosso crédito consignado privado (Crédito do Trabalhador), e a carteira está crescendo rápido. Agora queremos fortalece"
+  },
+  {
    "id": "Gupy-12989673",
    "titulo": "Analista de Dados Pleno",
    "empresa": "Compass UOL",
@@ -81,19 +107,6 @@
    "resumo": "Quem SomosSomos uma datatech apaixonada por dados.Transformamos informações em insights para que você possa tomar as melhores decisões para o seu negócio.Estamos aqui para oferecer soluções que te ajudam a encontrar perfis de clientes que estejam buscando novas linhas de crédito, diminuir a sua exposição ao risco, e proteger sua empresa contra fraudes.Nosso amplo portfólio de soluções inovadoras, "
   },
   {
-   "id": "Gupy-12980474",
-   "titulo": "Analista de Dados Sênior - RevOps | Remoto ",
-   "empresa": "Aurum",
-   "local": "",
-   "modelo": "remote",
-   "publicada": "2026-12-03",
-   "visto_em": "2026-12-04",
-   "link": "https://aurum.gupy.io/job/eyJqb2JJZCI6MTI5ODA0NzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 3,
-   "resumo": "Em primeiro lugar, queremos te contar um pouco mais sobre quem somos. Vamos lá?Muito prazer, nós somos a Aurum! 🖤Somos uma empresa consolidada no mercado de softwares jurídicos. Utilizamos as tecnologias mais inovadoras para uma nova forma de advogar. Nosso trabalho ajuda milhares de pessoas advogadas a gerenciarem melhor suas tarefas e aumentarem sua produtividade no dia a dia. Legal, né?Quer sab"
-  },
-  {
    "id": "Gupy-13009584",
    "titulo": " Business Analyst Senior (Setor Público) - (Remoto) - 9584",
    "empresa": "Softplan",
@@ -105,19 +118,6 @@
    "fonte": "Gupy",
    "nota": 3,
    "resumo": "[NÃO EDITAR] A Softplan é uma das maiores empresas de software para o setor público da América Latina. Há 35 anos, desenvolvemos soluções que transformam a vida de milhões de pessoas, impactando aproximadamente 95% da população brasileira e expandindo nossa atuação também para Colômbia e Peru.Nossas tecnologias impulsionam a transformação digital nos segmentos de Infraestrutura e Obras, Processos "
-  },
-  {
-   "id": "Gupy-12983083",
-   "titulo": "Coordenador(a) de Inteligência de Mercado ",
-   "empresa": "Copa Energia",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-12-03",
-   "visto_em": "2026-12-04",
-   "link": "https://carreirascopaenergia.gupy.io/job/eyJqb2JJZCI6MTI5ODMwODMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 2,
-   "resumo": "Somos a Copa Energia, uma empresa brasileira, referência em soluções energéticas e à frente das próximas inovações do setor para construir um amanhã melhor a partir de uma matriz energética mais limpa.Através das nossas duas marcas, Copagaz e Liquigás, respondemos por 25% da distribuição de Gás Liquefeito de Petróleo (GLP) do Brasil. Possuímos operações em 25 estados e Distrito Federal e cerca de "
   },
   {
    "id": "Gupy-12881928",
@@ -185,6 +185,19 @@
    "resumo": "VP: Comunicação e SustentabilidadeDir: SustentabilidadeLocal de Trabalho - EcoBerrini - São Paulo/SPEstamos em busca de um(a) Consultor(a) de Sustentabilidade, com atuação estratégica em mudanças climáticas, para integrar um time de talentos em uma multinacional reconhecida por sua sólida agenda ESG e pelo compromisso de incorporar a sustentabilidade à estratégia de negócio. Na Vivo, acreditamos q"
   },
   {
+   "id": "Gupy-12842071",
+   "titulo": "Business Development ",
+   "empresa": "F360",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-12-10",
+   "visto_em": "2026-12-11",
+   "link": "https://f360.gupy.io/job/eyJqb2JJZCI6MTI4NDIwNzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 0,
+   "resumo": "A F360 é uma empresa que simplifica a gestão financeira de empresas, conectando dados, estratégia e execução para gerar impacto real no negócio.Na F360, a missão da pessoa Analista de Business Development é abrir novos caminhos para o crescimento da companhia, identificando e qualificando oportunidades de mercado de alto potencial. Essa pessoa será o elo de conexão entre o Mercado, o time de Marke"
+  },
+  {
    "id": "Gupy-12988442",
    "titulo": "Business Development Manager (4849)",
    "empresa": "Keep Simple",
@@ -224,17 +237,30 @@
    "resumo": "A Gupy é uma empresa de tecnologia que une um grupo de pessoas desenvolvedoras, engenheiras e cientistas apaixonados em gerar inovação. Somos movidos por grandes desafios e precisamos de pessoas que amem tecnologia, aprendizado constante, e que tenham muita gana para nos ajudarem a transformar a Gupy na melhor e maior empresa de Recrutamento Tech do Brasil.Estamos crescendo muito rápido e criando "
   },
   {
-   "id": "Gupy-12923013",
-   "titulo": "Auxiliar de Escritório - Desenvolvimento de Negócios",
-   "empresa": "VAGAS CONFIDENCIAIS",
+   "id": "Gupy-13013168",
+   "titulo": "Key Account Manager | Soluções e Serviços de TI (Home Office)",
+   "empresa": "Somos BHS 💚",
    "local": "",
    "modelo": "remote",
-   "publicada": "2026-12-03",
-   "visto_em": "2026-12-04",
-   "link": "https://vagasconfi.gupy.io/job/eyJqb2JJZCI6MTI5MjMwMTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "publicada": "2026-12-10",
+   "visto_em": "2026-12-11",
+   "link": "https://bhs.gupy.io/job/eyJqb2JJZCI6MTMwMTMxNjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
    "fonte": "Gupy",
    "nota": 0,
-   "resumo": "Faça parte do nosso time de Desenvolvimento de Negócios!Responsabilidades e atribuiçõesAcompanhamento e auxilio dos analistas em demandas diárias;Cotações de frete internacional em todos os modais;Cadastro de Clientes no Broker;Apoio as demais areas.Requisitos e qualificaçõesEscolaridade mínima: Ensino Médio completo.Escolaridade desejável: Cursando ensino superior.Desejável: InglêsInformações adi"
+   "resumo": "Nós somos a BHS!Com mais de 30 anos de experiência no mercado, proporcionamos soluções modernas de TI. 🚀Somos reconhecidos como a MELHOR empresa para se trabalhar em MG e TI do BRASIL pelo GPTW - Great Place to Work, e estamos classificados como a 4ª melhor empresa para se trabalhar na categoria LATAM.✨ O que a gente espera de você?· Habilidade de relacionamento com pessoas de diferentes áreas e d"
+  },
+  {
+   "id": "Gupy-12901905",
+   "titulo": "Gerente de Contas (Key Account)| Non Retail - Nordeste",
+   "empresa": "Torrent do Brasil",
+   "local": "",
+   "modelo": "remote",
+   "publicada": "2026-12-10",
+   "visto_em": "2026-12-11",
+   "link": "https://torrentdobrasil.gupy.io/job/eyJqb2JJZCI6MTI5MDE5MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 0,
+   "resumo": "Na Torrent, um dos nossos valores é a Justiça e Cuidado - Promovendo Igualdade – por isso respeitamos as diferenças e valorizamos a diversidade. As nossas oportunidades estão disponíveis igualmente para todos, independente de identidade de gênero, cor, raça, nacionalidade, deficiência ou religião. Para nós, ser diverso, é ter equidade e garantir as oportunidades de forma justa, reconhecendo as nec"
   }
  ]
 }
