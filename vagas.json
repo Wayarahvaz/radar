@@ -1,20 +1,7 @@
 {
- "atualizado_em": "16/12/2026 às 16:56",
- "hoje": "2026-12-16",
+ "atualizado_em": "17/12/2026 às 13:34",
+ "hoje": "2026-12-17",
  "vagas": [
-  {
-   "id": "Gupy-13016567",
-   "titulo": "Analista Sênior de Inteligência de Mercado e Estratégia",
-   "empresa": "Confidencial",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-12-10",
-   "visto_em": "2026-12-11",
-   "link": "https://vagasconfidenciais1.gupy.io/job/eyJqb2JJZCI6MTMwMTY1NjcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 5,
-   "resumo": "Somos uma empresa de grande porte com atuação nacional e forte presença em seu mercado. Valorizamos a excelência, a colaboração e a busca constante por resultados, oferecendo um ambiente dinâmico e oportunidades de desenvolvimento profissional.Responsabilidades e atribuições Missão da Posição Transformar informações de mercado, tendências competitivas e indicadores de negócio em análises e recomen"
-  },
   {
    "id": "Gupy-13013279",
    "titulo": "Power BI Data Analyst | Senior (Remote)",
@@ -53,6 +40,32 @@
    "fonte": "Gupy",
    "nota": 3,
    "resumo": "O profissional será responsável por aumentar a presença da Globalsat em seu mercado de atuação, atendendo e desenvolvendo clientes estratégicos que demandam maior dedicação para a construção e manutenção de relacionamentos.Atuará na renovação e expansão de negócios existentes, bem como no desenvolvimento de novas oportunidades comerciais e projetos de curto e longo prazo.Deverá construir e manter "
+  },
+  {
+   "id": "Gupy-13044249",
+   "titulo": "Analista de BI – Gestão e Curadoria de Dashboards",
+   "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+   "local": "",
+   "modelo": "remote",
+   "publicada": "2026-12-16",
+   "visto_em": "2026-12-17",
+   "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDQyNDksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 2,
+   "resumo": "Nosso cliente tem uma plataforma própria para criação de dashboards, usada por várias áreas da empresa. Com o tempo, os relatórios se multiplicaram e hoje há duplicidades, indicadores divergentes e painéis que ninguém usa. Buscamos um(a) profissional para organizar esse acervo, conversar com as áreas para entender o que elas realmente precisam e propor melhorias: manter, ajustar, unificar, descont"
+  },
+  {
+   "id": "Gupy-13044157",
+   "titulo": "Consultor(a) de BI – Power BI e Databricks",
+   "empresa": "VENHA SER #SANGUELARANJA 🧡🚀",
+   "local": "",
+   "modelo": "remote",
+   "publicada": "2026-12-16",
+   "visto_em": "2026-12-17",
+   "link": "https://fcamara.gupy.io/job/eyJqb2JJZCI6MTMwNDQxNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 2,
+   "resumo": "Estamos em busca de um consultor com experiencia de migração de relatórios de Power BI para o Databricks, usando o AI/BI Dashboards (a ferramenta de dashboards nativa da plataforma) e o Unity Catalog como camada de dados governada. Buscamos um(a) profissional para conduzir a migração de ponta a ponta: levantar o que existe hoje, recriar modelos e indicadores, reconstruir os dashboards e garantir q"
   },
   {
    "id": "Gupy-12769422",
@@ -120,32 +133,6 @@
    "resumo": "Estamos buscando uma pessoa para atuar em Rentabilidade e Pricing, com papel estratégico na gestão do resultado econômico dos produtos. A posição será responsável por conectar receita, pricing, custos, rentabilidade e performance, identificando oportunidades e apoiando decisões que contribuam para o crescimento sustentável do negócio. Buscamos um perfil analítico, com visão de negócio e capacidade"
   },
   {
-   "id": "Gupy-13000742",
-   "titulo": "Consultor(a) Sustentabilidade - Oportunidade Exclusiva para Pessoas Pretas e Pardas - São Paulo/SP",
-   "empresa": "Vivo Diversidade",
-   "local": "São Paulo",
-   "modelo": "hybrid",
-   "publicada": "2026-12-10",
-   "visto_em": "2026-12-09",
-   "link": "https://vivodiversidade.gupy.io/job/eyJqb2JJZCI6MTMwMDA3NDIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
-   "fonte": "Gupy",
-   "nota": 1,
-   "resumo": "VP: Comunicação e SustentabilidadeDir: SustentabilidadeLocal de Trabalho - EcoBerrini - São Paulo/SPEstamos em busca de um(a) Consultor(a) de Sustentabilidade, com atuação estratégica em mudanças climáticas, para integrar um time de talentos em uma multinacional reconhecida por sua sólida agenda ESG e pelo compromisso de incorporar a sustentabilidade à estratégia de negócio. Na Vivo, acreditamos q"
-  },
-  {
-   "id": "RemoteOK-1138848",
-   "titulo": "Business Operations & Admin Coordinator",
-   "empresa": "D2B",
-   "local": "",
-   "modelo": "remote",
-   "publicada": "2026-12-10",
-   "visto_em": "2026-12-12",
-   "link": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
-   "fonte": "RemoteOK",
-   "nota": 1,
-   "resumo": "Position: Business Operations & Admin CoordinatorÂ Salary: PHP 65,000 - PHP 75,000 Working Hours & Conditions: Observing AU business hours Holidays: Observing AU holidays ROLE OVERVIEW: Our Client is a well-established, artisanal group of food, wine, and hospitality businesses spanning certified organic fresh food production, a signature restaurant and cooking school, and a biodynamic vineyard. Wi"
-  },
-  {
    "id": "Gupy-13029888",
    "titulo": "Coordenadora/Coordenador Inteligência de Mercado e Performance Comercial",
    "empresa": "Votorantim Cimentos",
@@ -157,6 +144,19 @@
    "fonte": "Gupy",
    "nota": 0,
    "resumo": "Há 90 anos construímos o futuro do Brasil e da construção. Somos uma multinacional brasileira de construção e soluções sustentáveis, presente em 9 países, com mais de 13.900 pessoas. Aqui, o desenvolvimento é real: somos uma escola formadora, com mobilidade entre áreas e negócios, ambiente exigente e respeitoso, e carreiras construídas ao longo do tempo. Na Votorantim Cimentos, nada nasce pronto. "
+  },
+  {
+   "id": "Gupy-13044080",
+   "titulo": "Gerente de Pesquisa de Mercado e Atendimento | Enterprise",
+   "empresa": "MindMiners",
+   "local": "São Paulo",
+   "modelo": "hybrid",
+   "publicada": "2026-12-16",
+   "visto_em": "2026-12-17",
+   "link": "https://mindminers.gupy.io/job/eyJqb2JJZCI6MTMwNDQwODAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=",
+   "fonte": "Gupy",
+   "nota": 0,
+   "resumo": "Quem somos 🌎Na MindMiners, conectamos tecnologia, pesquisa e inteligência de mercado para ajudar empresas a entender pessoas e tomar melhores decisões. Acreditamos que informação de qualidade e boas perguntas abrem caminhos para inovação, crescimento e impacto real.Trabalhamos com autonomia, responsabilidade, colaboração e curiosidade. Queremos tornar a inteligência sobre pessoas mais acessível, á"
   },
   {
    "id": "Gupy-13040444",
